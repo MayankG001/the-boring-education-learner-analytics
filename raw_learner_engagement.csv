@@ -1,0 +1,151 @@
+user_id,track,module_name,raw_topic_tag,lessons_total,lessons_completed,time_spent_mins,quiz_score
+U1001,Shiksha,JS Basics,JS_CLOSURE-JR,10,2,24,47.5
+U1002,Shiksha,JS Basics,js-promises jr,10,4,48,52.7
+U1003,Shiksha,JS Basics,  JS_CLOSURE-MEDIUM  ,10,9,153,81.6
+U1004,Shiksha,JS Basics,  js_promises mid  ,10,2,16,52.2
+U1005,Shiksha,JS Basics,JS_PROMISES-MEDIUM,10,4,40,52.7
+U1006,Shiksha,JS Basics,JS-CLOSURE JUNIOR,10,2,24,55.5
+U1007,Shiksha,JS Basics,  JS-EVENTLOOP-ENTRY  ,10,9,126,91.7
+U1008,Shiksha,JS Basics,js closure-medium,10,10,170,89.6
+U1009,Shiksha,JS Basics,  js eventloop jr  ,10,2,22,48.9
+U1010,Shiksha,JS Basics,  JS EVENTLOOP  ,10,3,27,44.6
+U1011,Shiksha,JS Basics,js_closure_Mid,10,3,33,57.8
+U1012,Shiksha,JS Basics,js-eventloop_MEDIUM,10,8,144,82.6
+U1013,Shiksha,JS Basics,  JS-CLOSURE_ENTRY  ,10,2,24,46.7
+U1014,Shiksha,JS Basics,js_promises mid,10,2,20,47.8
+U1015,Shiksha,JS Basics,js-promises_Mid,10,8,120,88.3
+U1016,Shiksha,JS Basics,  js_closure  ,10,8,120,88.6
+U1017,Shiksha,React Interview,react-hooks-Mid,12,5,55,56.7
+U1018,Shiksha,React Interview,react-vdom Mid,12,2,20,62.5
+U1019,Shiksha,React Interview,react_state_JR,12,3,24,53.4
+U1020,Shiksha,React Interview,  react-vdom-medium  ,12,2,16,47.8
+U1021,Shiksha,React Interview,react state,12,12,240,88.3
+U1022,Shiksha,React Interview,REACT HOOKS-MID,12,12,228,82.9
+U1023,Shiksha,React Interview,react-hooks-mid,12,2,22,60.6
+U1024,Shiksha,React Interview,  react vdom  ,12,4,32,61.0
+U1025,Shiksha,React Interview,  react state  ,12,5,50,50.7
+U1026,Shiksha,React Interview,react-hooks jr,12,3,30,48.2
+U1027,Shiksha,React Interview,  REACT_VDOM-ENTRY  ,12,11,154,81.7
+U1028,Shiksha,React Interview,react-state entry,12,5,45,48.8
+U1029,Shiksha,React Interview,REACT-HOOKS ENTRY,12,2,18,49.1
+U1030,Shiksha,React Interview,react hooks Junior,12,5,50,61.3
+U1031,Shiksha,Logic Building,  logic-loops_medium  ,8,3,33,54.5
+U1032,Shiksha,Logic Building,  logic arrays-Mid  ,8,2,24,59.3
+U1033,Shiksha,Logic Building,LOGIC-LOOPS JR,8,2,16,45.7
+U1034,Shiksha,Logic Building,logic_loops-Junior,8,2,22,60.3
+U1035,Shiksha,Logic Building,logic-arrays medium,8,8,160,81.9
+U1036,Shiksha,Logic Building,logic-loops,8,2,16,61.8
+U1037,Shiksha,Logic Building,logic_loops_entry,8,2,18,54.3
+U1038,Shiksha,Logic Building,LOGIC LOOPS,8,3,33,54.5
+U1039,Shiksha,Logic Building,LOGIC-LOOPS-ENTRY,8,3,30,54.6
+U1040,Shiksha,Logic Building,LOGIC-ARRAYS-JR,8,3,33,60.1
+U1041,Shiksha,Backend Dev,  NODE-REST_MID  ,14,14,238,93.9
+U1042,Shiksha,Backend Dev,node_rest-JR,14,2,24,56.6
+U1043,Shiksha,Backend Dev,node_rest-MEDIUM,14,4,32,56.4
+U1044,Shiksha,Backend Dev,node-express-jr,14,6,60,47.4
+U1045,Shiksha,Backend Dev,  node express MEDIUM  ,14,4,48,51.0
+U1046,Shiksha,Backend Dev,node_rest-mid,14,3,24,50.7
+U1047,Shiksha,Backend Dev,  node-express-Mid  ,14,12,204,86.5
+U1048,Shiksha,Backend Dev,node rest_Mid,14,5,60,61.9
+U1049,Shiksha,Backend Dev,  node-express MEDIUM  ,14,2,24,62.1
+U1050,Shiksha,Backend Dev,node_express-jr,14,5,60,60.2
+U1051,Shiksha,Backend Dev,node-rest_MEDIUM,14,4,32,47.2
+U1052,Shiksha,Backend Dev,  node-rest_Junior  ,14,13,260,79.7
+U1053,DSA Yatra,Arrays & Hashing,arrays twosum_entry,15,14,196,92.9
+U1054,DSA Yatra,Arrays & Hashing,  ARRAYS_ANAGRAM-MEDIUM  ,15,15,300,83.0
+U1055,DSA Yatra,Arrays & Hashing,  ARRAYS-TWOSUM MID  ,15,13,260,79.4
+U1056,DSA Yatra,Arrays & Hashing,arrays anagram,15,5,55,60.8
+U1057,DSA Yatra,Arrays & Hashing,  ARRAYS-TOPK-MID  ,15,14,210,83.6
+U1058,DSA Yatra,Arrays & Hashing,arrays-anagram-MEDIUM,15,14,238,78.5
+U1059,DSA Yatra,Arrays & Hashing,  arrays_twosum mid  ,15,13,234,86.9
+U1060,DSA Yatra,Arrays & Hashing,  arrays_twosum_medium  ,15,14,280,87.2
+U1061,DSA Yatra,Arrays & Hashing,  arrays-topk_entry  ,15,15,300,91.5
+U1062,DSA Yatra,Arrays & Hashing,  arrays twosum-entry  ,15,6,48,47.5
+U1063,DSA Yatra,Arrays & Hashing,arrays_anagram-mid,15,15,285,82.3
+U1064,DSA Yatra,Arrays & Hashing,arrays-topk-medium,15,13,234,88.9
+U1065,DSA Yatra,Two Pointers,twopointers-water JR,12,10,170,85.1
+U1066,DSA Yatra,Two Pointers,  twopointers_palindrome  ,12,10,170,83.8
+U1067,DSA Yatra,Two Pointers,  twopointers water-jr  ,12,11,187,90.0
+U1068,DSA Yatra,Two Pointers,  TWOPOINTERS_WATER_MID  ,12,12,228,83.9
+U1069,DSA Yatra,Two Pointers,TWOPOINTERS WATER JUNIOR,12,3,27,56.1
+U1070,DSA Yatra,Two Pointers,  twopointers palindrome-entry  ,12,11,198,86.5
+U1071,DSA Yatra,Two Pointers,  TWOPOINTERS WATER-MID  ,12,4,44,61.9
+U1072,DSA Yatra,Two Pointers,twopointers palindrome Mid,12,11,154,87.7
+U1073,DSA Yatra,Two Pointers,  twopointers_palindrome-jr  ,12,12,180,91.9
+U1074,DSA Yatra,Two Pointers,TWOPOINTERS-PALINDROME_MID,12,4,48,51.2
+U1075,DSA Yatra,Sliding Window,slidingwindow-max_jr,12,11,165,83.4
+U1076,DSA Yatra,Sliding Window,slidingwindow-substr-entry,12,10,150,86.4
+U1077,DSA Yatra,Sliding Window,slidingwindow max,12,10,140,91.7
+U1078,DSA Yatra,Sliding Window,slidingwindow_max-Junior,12,12,204,94.8
+U1079,DSA Yatra,Sliding Window,  slidingwindow-max-JR  ,12,12,216,93.8
+U1080,DSA Yatra,Sliding Window,  slidingwindow substr_Mid  ,12,10,190,82.1
+U1081,DSA Yatra,Sliding Window,  slidingwindow substr_jr  ,12,10,160,83.4
+U1082,DSA Yatra,Sliding Window,slidingwindow substr_medium,12,2,16,60.1
+U1083,DSA Yatra,Binary Search,  binarysearch-rotated jr  ,10,10,180,86.4
+U1084,DSA Yatra,Binary Search,binarysearch-rotated_medium,10,10,180,81.6
+U1085,DSA Yatra,Binary Search,  binarysearch_rotated-medium  ,10,2,18,53.4
+U1086,DSA Yatra,Binary Search,  binarysearch-rotated-medium  ,10,10,170,80.0
+U1087,DSA Yatra,Binary Search,binarysearch_rotated_entry,10,8,152,92.3
+U1088,DSA Yatra,Binary Search,  BINARYSEARCH ROTATED  ,10,10,180,90.0
+U1089,DSA Yatra,Binary Search,binarysearch rotated mid,10,8,136,84.3
+U1090,DSA Yatra,Binary Search,binarysearch_rotated_Junior,10,9,144,90.0
+U1091,DSA Yatra,Binary Search,binarysearch basic medium,10,9,180,93.4
+U1092,DSA Yatra,Binary Search,  binarysearch basic  ,10,3,33,45.1
+U1093,Interview Prep,System Design,  sysdesign ratelimiter SR  ,8,6,102,89.6
+U1094,Interview Prep,System Design,sysdesign ratelimiter Senior,8,6,84,79.4
+U1095,Interview Prep,System Design,  sysdesign-urlshortener_SR  ,8,7,126,78.2
+U1096,Interview Prep,System Design,sysdesign_urlshortener_SR,8,7,119,93.7
+U1097,Interview Prep,System Design,  SYSDESIGN_CACHING SENIOR  ,8,8,120,94.5
+U1098,Interview Prep,System Design,sysdesign_urlshortener-SR,8,7,98,83.0
+U1099,Interview Prep,System Design,SYSDESIGN_CACHING-SR,8,8,112,93.3
+U1100,Interview Prep,System Design,sysdesign-urlshortener_Senior,8,7,119,85.7
+U1101,Interview Prep,JavaScript Q&A,js async JR,10,9,153,84.6
+U1102,Interview Prep,JavaScript Q&A,  js hoisting_JR  ,10,10,140,89.9
+U1103,Interview Prep,JavaScript Q&A,  js-hoisting_mid  ,10,8,128,80.3
+U1104,Interview Prep,JavaScript Q&A,js_async-MEDIUM,10,8,120,88.4
+U1105,Interview Prep,JavaScript Q&A,js-async-MEDIUM,10,8,112,80.8
+U1106,Interview Prep,JavaScript Q&A,  js_hoisting  ,10,8,120,84.4
+U1107,Interview Prep,JavaScript Q&A,js hoisting,10,8,120,92.3
+U1108,Interview Prep,JavaScript Q&A,js hoisting-MEDIUM,10,10,140,92.7
+U1109,Interview Prep,React Q&A,  react lifecycle Mid  ,10,8,144,87.9
+U1110,Interview Prep,React Q&A,react lifecycle_Mid,10,8,152,85.7
+U1111,Interview Prep,React Q&A,  react-redux_entry  ,10,9,135,92.9
+U1112,Interview Prep,React Q&A,REACT-LIFECYCLE-JUNIOR,10,3,30,53.9
+U1113,Interview Prep,React Q&A,react-lifecycle_mid,10,8,128,79.5
+U1114,Interview Prep,React Q&A,react redux-mid,10,10,180,90.8
+U1115,Interview Prep,React Q&A,REACT_REDUX MID,10,9,135,88.5
+U1116,Interview Prep,React Q&A,react redux_entry,10,10,200,85.4
+U1117,OnCampus,DBMS & SQL,sql indexing,10,10,200,84.7
+U1118,OnCampus,DBMS & SQL,  sql_indexing_Junior  ,10,8,120,91.5
+U1119,OnCampus,DBMS & SQL,sql-indexing_JR,10,8,144,82.4
+U1120,OnCampus,DBMS & SQL,sql_joins_Junior,10,9,144,83.6
+U1121,OnCampus,DBMS & SQL,sql_joins_jr,10,10,200,87.1
+U1122,OnCampus,DBMS & SQL,SQL-INDEXING-JR,10,10,170,80.4
+U1123,OnCampus,DBMS & SQL,  sql joins_JR  ,10,8,128,93.2
+U1124,OnCampus,DBMS & SQL,  SQL JOINS_ENTRY  ,10,9,144,88.2
+U1125,OnCampus,DBMS & SQL,  sql-indexing  ,10,9,162,82.7
+U1126,OnCampus,Operating Systems,  OS-SCHEDULING JR  ,10,2,22,54.2
+U1127,OnCampus,Operating Systems,OS-DEADLOCK-JUNIOR,10,8,144,86.6
+U1128,OnCampus,Operating Systems,os deadlock jr,10,2,20,53.1
+U1129,OnCampus,Operating Systems,os scheduling-entry,10,8,112,82.7
+U1130,OnCampus,Operating Systems,OS_DEADLOCK-JR,10,8,160,94.8
+U1131,OnCampus,Operating Systems,os-scheduling entry,10,9,180,88.5
+U1132,OnCampus,Operating Systems,os scheduling-Junior,10,8,128,79.1
+U1133,OnCampus,Operating Systems,os-deadlock jr,10,4,40,61.0
+U1134,OnCampus,Computer Networks,cn_tcpip jr,10,3,30,52.5
+U1135,OnCampus,Computer Networks,cn http-entry,10,2,22,58.0
+U1136,OnCampus,Computer Networks,cn http-JR,10,8,120,81.6
+U1137,OnCampus,Computer Networks,  cn http_Junior  ,10,2,16,50.5
+U1138,OnCampus,Computer Networks,cn_http entry,10,8,160,86.5
+U1139,OnCampus,Computer Networks,cn http_JR,10,9,126,87.5
+U1140,OnCampus,Computer Networks,  cn http-Junior  ,10,2,22,50.4
+U1141,OnCampus,Computer Networks,cn http,10,10,180,84.1
+U1142,OnCampus,Quantitative Aptitude,  APTITUDE-PERMUTATION_JR  ,12,10,180,78.1
+U1143,OnCampus,Quantitative Aptitude,aptitude permutation_entry,12,11,209,81.2
+U1144,OnCampus,Quantitative Aptitude,  aptitude probability  ,12,4,40,60.0
+U1145,OnCampus,Quantitative Aptitude,aptitude-permutation Junior,12,2,18,62.7
+U1146,OnCampus,Quantitative Aptitude,aptitude-permutation JR,12,12,168,91.9
+U1147,OnCampus,Quantitative Aptitude,  aptitude-probability_jr  ,12,4,36,59.6
+U1148,OnCampus,Quantitative Aptitude,aptitude probability,12,11,187,82.8
+U1149,OnCampus,Quantitative Aptitude,aptitude probability JR,12,3,33,57.5
+U1150,OnCampus,Quantitative Aptitude,  APTITUDE PERMUTATION_ENTRY  ,12,12,228,90.0

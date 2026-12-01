@@ -1,0 +1,151 @@
+user_id,track,module_name,lessons_total,lessons_completed,time_spent_mins,quiz_score,Clean_Topic,Role_Level,Completion_Rate_Pct,Dropped_Off
+U1001,Shiksha,JS Basics,10,2,24,47.5,JS CLOSURE,Junior,20.0,True
+U1002,Shiksha,JS Basics,10,4,48,52.7,JS PROMISES,Junior,40.0,True
+U1003,Shiksha,JS Basics,10,9,153,81.6,JS CLOSURE,Mid,90.0,False
+U1004,Shiksha,JS Basics,10,2,16,52.2,JS PROMISES,Mid,20.0,True
+U1005,Shiksha,JS Basics,10,4,40,52.7,JS PROMISES,Mid,40.0,True
+U1006,Shiksha,JS Basics,10,2,24,55.5,JS CLOSURE,Junior,20.0,True
+U1007,Shiksha,JS Basics,10,9,126,91.7,JS EVENTLOOP,Junior,90.0,False
+U1008,Shiksha,JS Basics,10,10,170,89.6,JS CLOSURE,Mid,100.0,False
+U1009,Shiksha,JS Basics,10,2,22,48.9,JS EVENTLOOP,Junior,20.0,True
+U1010,Shiksha,JS Basics,10,3,27,44.6,JS EVENTLOOP,Junior,30.0,True
+U1011,Shiksha,JS Basics,10,3,33,57.8,JS CLOSURE,Mid,30.0,True
+U1012,Shiksha,JS Basics,10,8,144,82.6,JS EVENTLOOP,Mid,80.0,False
+U1013,Shiksha,JS Basics,10,2,24,46.7,JS CLOSURE,Junior,20.0,True
+U1014,Shiksha,JS Basics,10,2,20,47.8,JS PROMISES,Mid,20.0,True
+U1015,Shiksha,JS Basics,10,8,120,88.3,JS PROMISES,Mid,80.0,False
+U1016,Shiksha,JS Basics,10,8,120,88.6,JS CLOSURE,Junior,80.0,False
+U1017,Shiksha,React Interview,12,5,55,56.7,REACT HOOKS,Mid,41.7,True
+U1018,Shiksha,React Interview,12,2,20,62.5,REACT VDOM,Mid,16.7,True
+U1019,Shiksha,React Interview,12,3,24,53.4,REACT STATE,Junior,25.0,True
+U1020,Shiksha,React Interview,12,2,16,47.8,REACT VDOM,Mid,16.7,True
+U1021,Shiksha,React Interview,12,12,240,88.3,REACT STATE,Junior,100.0,False
+U1022,Shiksha,React Interview,12,12,228,82.9,REACT HOOKS,Mid,100.0,False
+U1023,Shiksha,React Interview,12,2,22,60.6,REACT HOOKS,Mid,16.7,True
+U1024,Shiksha,React Interview,12,4,32,61.0,REACT VDOM,Junior,33.3,True
+U1025,Shiksha,React Interview,12,5,50,50.7,REACT STATE,Junior,41.7,True
+U1026,Shiksha,React Interview,12,3,30,48.2,REACT HOOKS,Junior,25.0,True
+U1027,Shiksha,React Interview,12,11,154,81.7,REACT VDOM,Junior,91.7,False
+U1028,Shiksha,React Interview,12,5,45,48.8,REACT STATE,Junior,41.7,True
+U1029,Shiksha,React Interview,12,2,18,49.1,REACT HOOKS,Junior,16.7,True
+U1030,Shiksha,React Interview,12,5,50,61.3,REACT HOOKS,Junior,41.7,True
+U1031,Shiksha,Logic Building,8,3,33,54.5,LOGIC LOOPS,Mid,37.5,True
+U1032,Shiksha,Logic Building,8,2,24,59.3,LOGIC ARRAYS,Mid,25.0,True
+U1033,Shiksha,Logic Building,8,2,16,45.7,LOGIC LOOPS,Junior,25.0,True
+U1034,Shiksha,Logic Building,8,2,22,60.3,LOGIC LOOPS,Junior,25.0,True
+U1035,Shiksha,Logic Building,8,8,160,81.9,LOGIC ARRAYS,Mid,100.0,False
+U1036,Shiksha,Logic Building,8,2,16,61.8,LOGIC LOOPS,Junior,25.0,True
+U1037,Shiksha,Logic Building,8,2,18,54.3,LOGIC LOOPS,Junior,25.0,True
+U1038,Shiksha,Logic Building,8,3,33,54.5,LOGIC LOOPS,Junior,37.5,True
+U1039,Shiksha,Logic Building,8,3,30,54.6,LOGIC LOOPS,Junior,37.5,True
+U1040,Shiksha,Logic Building,8,3,33,60.1,LOGIC ARRAYS,Junior,37.5,True
+U1041,Shiksha,Backend Dev,14,14,238,93.9,NODE REST,Mid,100.0,False
+U1042,Shiksha,Backend Dev,14,2,24,56.6,NODE REST,Junior,14.3,True
+U1043,Shiksha,Backend Dev,14,4,32,56.4,NODE REST,Mid,28.6,True
+U1044,Shiksha,Backend Dev,14,6,60,47.4,NODE EXPRESS,Junior,42.9,True
+U1045,Shiksha,Backend Dev,14,4,48,51.0,NODE EXPRESS,Mid,28.6,True
+U1046,Shiksha,Backend Dev,14,3,24,50.7,NODE REST,Mid,21.4,True
+U1047,Shiksha,Backend Dev,14,12,204,86.5,NODE EXPRESS,Mid,85.7,False
+U1048,Shiksha,Backend Dev,14,5,60,61.9,NODE REST,Mid,35.7,True
+U1049,Shiksha,Backend Dev,14,2,24,62.1,NODE EXPRESS,Mid,14.3,True
+U1050,Shiksha,Backend Dev,14,5,60,60.2,NODE EXPRESS,Junior,35.7,True
+U1051,Shiksha,Backend Dev,14,4,32,47.2,NODE REST,Mid,28.6,True
+U1052,Shiksha,Backend Dev,14,13,260,79.7,NODE REST,Junior,92.9,False
+U1053,DSA Yatra,Arrays & Hashing,15,14,196,92.9,ARRAYS TWOSUM,Junior,93.3,False
+U1054,DSA Yatra,Arrays & Hashing,15,15,300,83.0,ARRAYS ANAGRAM,Mid,100.0,False
+U1055,DSA Yatra,Arrays & Hashing,15,13,260,79.4,ARRAYS TWOSUM,Mid,86.7,False
+U1056,DSA Yatra,Arrays & Hashing,15,5,55,60.8,ARRAYS ANAGRAM,Junior,33.3,True
+U1057,DSA Yatra,Arrays & Hashing,15,14,210,83.6,ARRAYS TOPK,Mid,93.3,False
+U1058,DSA Yatra,Arrays & Hashing,15,14,238,78.5,ARRAYS ANAGRAM,Mid,93.3,False
+U1059,DSA Yatra,Arrays & Hashing,15,13,234,86.9,ARRAYS TWOSUM,Mid,86.7,False
+U1060,DSA Yatra,Arrays & Hashing,15,14,280,87.2,ARRAYS TWOSUM,Mid,93.3,False
+U1061,DSA Yatra,Arrays & Hashing,15,15,300,91.5,ARRAYS TOPK,Junior,100.0,False
+U1062,DSA Yatra,Arrays & Hashing,15,6,48,47.5,ARRAYS TWOSUM,Junior,40.0,True
+U1063,DSA Yatra,Arrays & Hashing,15,15,285,82.3,ARRAYS ANAGRAM,Mid,100.0,False
+U1064,DSA Yatra,Arrays & Hashing,15,13,234,88.9,ARRAYS TOPK,Mid,86.7,False
+U1065,DSA Yatra,Two Pointers,12,10,170,85.1,TWOPOINTERS WATER,Junior,83.3,False
+U1066,DSA Yatra,Two Pointers,12,10,170,83.8,TWOPOINTERS PALINDROME,Junior,83.3,False
+U1067,DSA Yatra,Two Pointers,12,11,187,90.0,TWOPOINTERS WATER,Junior,91.7,False
+U1068,DSA Yatra,Two Pointers,12,12,228,83.9,TWOPOINTERS WATER,Mid,100.0,False
+U1069,DSA Yatra,Two Pointers,12,3,27,56.1,TWOPOINTERS WATER,Junior,25.0,True
+U1070,DSA Yatra,Two Pointers,12,11,198,86.5,TWOPOINTERS PALINDROME,Junior,91.7,False
+U1071,DSA Yatra,Two Pointers,12,4,44,61.9,TWOPOINTERS WATER,Mid,33.3,True
+U1072,DSA Yatra,Two Pointers,12,11,154,87.7,TWOPOINTERS PALINDROME,Mid,91.7,False
+U1073,DSA Yatra,Two Pointers,12,12,180,91.9,TWOPOINTERS PALINDROME,Junior,100.0,False
+U1074,DSA Yatra,Two Pointers,12,4,48,51.2,TWOPOINTERS PALINDROME,Mid,33.3,True
+U1075,DSA Yatra,Sliding Window,12,11,165,83.4,SLIDINGWINDOW MAX,Junior,91.7,False
+U1076,DSA Yatra,Sliding Window,12,10,150,86.4,SLIDINGWINDOW SUBSTR,Junior,83.3,False
+U1077,DSA Yatra,Sliding Window,12,10,140,91.7,SLIDINGWINDOW MAX,Junior,83.3,False
+U1078,DSA Yatra,Sliding Window,12,12,204,94.8,SLIDINGWINDOW MAX,Junior,100.0,False
+U1079,DSA Yatra,Sliding Window,12,12,216,93.8,SLIDINGWINDOW MAX,Junior,100.0,False
+U1080,DSA Yatra,Sliding Window,12,10,190,82.1,SLIDINGWINDOW SUBSTR,Mid,83.3,False
+U1081,DSA Yatra,Sliding Window,12,10,160,83.4,SLIDINGWINDOW SUBSTR,Junior,83.3,False
+U1082,DSA Yatra,Sliding Window,12,2,16,60.1,SLIDINGWINDOW SUBSTR,Mid,16.7,True
+U1083,DSA Yatra,Binary Search,10,10,180,86.4,BINARYSEARCH ROTATED,Junior,100.0,False
+U1084,DSA Yatra,Binary Search,10,10,180,81.6,BINARYSEARCH ROTATED,Mid,100.0,False
+U1085,DSA Yatra,Binary Search,10,2,18,53.4,BINARYSEARCH ROTATED,Mid,20.0,True
+U1086,DSA Yatra,Binary Search,10,10,170,80.0,BINARYSEARCH ROTATED,Mid,100.0,False
+U1087,DSA Yatra,Binary Search,10,8,152,92.3,BINARYSEARCH ROTATED,Junior,80.0,False
+U1088,DSA Yatra,Binary Search,10,10,180,90.0,BINARYSEARCH ROTATED,Junior,100.0,False
+U1089,DSA Yatra,Binary Search,10,8,136,84.3,BINARYSEARCH ROTATED,Mid,80.0,False
+U1090,DSA Yatra,Binary Search,10,9,144,90.0,BINARYSEARCH ROTATED,Junior,90.0,False
+U1091,DSA Yatra,Binary Search,10,9,180,93.4,BINARYSEARCH BASIC,Mid,90.0,False
+U1092,DSA Yatra,Binary Search,10,3,33,45.1,BINARYSEARCH BASIC,Junior,30.0,True
+U1093,Interview Prep,System Design,8,6,102,89.6,SYSDESIGN RATELIMITER,Senior,75.0,False
+U1094,Interview Prep,System Design,8,6,84,79.4,SYSDESIGN RATELIMITER,Senior,75.0,False
+U1095,Interview Prep,System Design,8,7,126,78.2,SYSDESIGN URLSHORTENER,Senior,87.5,False
+U1096,Interview Prep,System Design,8,7,119,93.7,SYSDESIGN URLSHORTENER,Senior,87.5,False
+U1097,Interview Prep,System Design,8,8,120,94.5,SYSDESIGN CACHING,Senior,100.0,False
+U1098,Interview Prep,System Design,8,7,98,83.0,SYSDESIGN URLSHORTENER,Senior,87.5,False
+U1099,Interview Prep,System Design,8,8,112,93.3,SYSDESIGN CACHING,Senior,100.0,False
+U1100,Interview Prep,System Design,8,7,119,85.7,SYSDESIGN URLSHORTENER,Senior,87.5,False
+U1101,Interview Prep,JavaScript Q&A,10,9,153,84.6,JS ASYNC,Junior,90.0,False
+U1102,Interview Prep,JavaScript Q&A,10,10,140,89.9,JS HOISTING,Junior,100.0,False
+U1103,Interview Prep,JavaScript Q&A,10,8,128,80.3,JS HOISTING,Mid,80.0,False
+U1104,Interview Prep,JavaScript Q&A,10,8,120,88.4,JS ASYNC,Mid,80.0,False
+U1105,Interview Prep,JavaScript Q&A,10,8,112,80.8,JS ASYNC,Mid,80.0,False
+U1106,Interview Prep,JavaScript Q&A,10,8,120,84.4,JS HOISTING,Junior,80.0,False
+U1107,Interview Prep,JavaScript Q&A,10,8,120,92.3,JS HOISTING,Junior,80.0,False
+U1108,Interview Prep,JavaScript Q&A,10,10,140,92.7,JS HOISTING,Mid,100.0,False
+U1109,Interview Prep,React Q&A,10,8,144,87.9,REACT LIFECYCLE,Mid,80.0,False
+U1110,Interview Prep,React Q&A,10,8,152,85.7,REACT LIFECYCLE,Mid,80.0,False
+U1111,Interview Prep,React Q&A,10,9,135,92.9,REACT REDUX,Junior,90.0,False
+U1112,Interview Prep,React Q&A,10,3,30,53.9,REACT LIFECYCLE,Junior,30.0,True
+U1113,Interview Prep,React Q&A,10,8,128,79.5,REACT LIFECYCLE,Mid,80.0,False
+U1114,Interview Prep,React Q&A,10,10,180,90.8,REACT REDUX,Mid,100.0,False
+U1115,Interview Prep,React Q&A,10,9,135,88.5,REACT REDUX,Mid,90.0,False
+U1116,Interview Prep,React Q&A,10,10,200,85.4,REACT REDUX,Junior,100.0,False
+U1117,OnCampus,DBMS & SQL,10,10,200,84.7,SQL INDEXING,Junior,100.0,False
+U1118,OnCampus,DBMS & SQL,10,8,120,91.5,SQL INDEXING,Junior,80.0,False
+U1119,OnCampus,DBMS & SQL,10,8,144,82.4,SQL INDEXING,Junior,80.0,False
+U1120,OnCampus,DBMS & SQL,10,9,144,83.6,SQL JOINS,Junior,90.0,False
+U1121,OnCampus,DBMS & SQL,10,10,200,87.1,SQL JOINS,Junior,100.0,False
+U1122,OnCampus,DBMS & SQL,10,10,170,80.4,SQL INDEXING,Junior,100.0,False
+U1123,OnCampus,DBMS & SQL,10,8,128,93.2,SQL JOINS,Junior,80.0,False
+U1124,OnCampus,DBMS & SQL,10,9,144,88.2,SQL JOINS,Junior,90.0,False
+U1125,OnCampus,DBMS & SQL,10,9,162,82.7,SQL INDEXING,Junior,90.0,False
+U1126,OnCampus,Operating Systems,10,2,22,54.2,OS SCHEDULING,Junior,20.0,True
+U1127,OnCampus,Operating Systems,10,8,144,86.6,OS DEADLOCK,Junior,80.0,False
+U1128,OnCampus,Operating Systems,10,2,20,53.1,OS DEADLOCK,Junior,20.0,True
+U1129,OnCampus,Operating Systems,10,8,112,82.7,OS SCHEDULING,Junior,80.0,False
+U1130,OnCampus,Operating Systems,10,8,160,94.8,OS DEADLOCK,Junior,80.0,False
+U1131,OnCampus,Operating Systems,10,9,180,88.5,OS SCHEDULING,Junior,90.0,False
+U1132,OnCampus,Operating Systems,10,8,128,79.1,OS SCHEDULING,Junior,80.0,False
+U1133,OnCampus,Operating Systems,10,4,40,61.0,OS DEADLOCK,Junior,40.0,True
+U1134,OnCampus,Computer Networks,10,3,30,52.5,CN TCPIP,Junior,30.0,True
+U1135,OnCampus,Computer Networks,10,2,22,58.0,CN HTTP,Junior,20.0,True
+U1136,OnCampus,Computer Networks,10,8,120,81.6,CN HTTP,Junior,80.0,False
+U1137,OnCampus,Computer Networks,10,2,16,50.5,CN HTTP,Junior,20.0,True
+U1138,OnCampus,Computer Networks,10,8,160,86.5,CN HTTP,Junior,80.0,False
+U1139,OnCampus,Computer Networks,10,9,126,87.5,CN HTTP,Junior,90.0,False
+U1140,OnCampus,Computer Networks,10,2,22,50.4,CN HTTP,Junior,20.0,True
+U1141,OnCampus,Computer Networks,10,10,180,84.1,CN HTTP,Junior,100.0,False
+U1142,OnCampus,Quantitative Aptitude,12,10,180,78.1,APTITUDE PERMUTATION,Junior,83.3,False
+U1143,OnCampus,Quantitative Aptitude,12,11,209,81.2,APTITUDE PERMUTATION,Junior,91.7,False
+U1144,OnCampus,Quantitative Aptitude,12,4,40,60.0,APTITUDE PROBABILITY,Junior,33.3,True
+U1145,OnCampus,Quantitative Aptitude,12,2,18,62.7,APTITUDE PERMUTATION,Junior,16.7,True
+U1146,OnCampus,Quantitative Aptitude,12,12,168,91.9,APTITUDE PERMUTATION,Junior,100.0,False
+U1147,OnCampus,Quantitative Aptitude,12,4,36,59.6,APTITUDE PROBABILITY,Junior,33.3,True
+U1148,OnCampus,Quantitative Aptitude,12,11,187,82.8,APTITUDE PROBABILITY,Junior,91.7,False
+U1149,OnCampus,Quantitative Aptitude,12,3,33,57.5,APTITUDE PROBABILITY,Junior,25.0,True
+U1150,OnCampus,Quantitative Aptitude,12,12,228,90.0,APTITUDE PERMUTATION,Junior,100.0,False

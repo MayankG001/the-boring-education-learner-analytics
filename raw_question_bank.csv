@@ -1,0 +1,521 @@
+question_id,track,module_name,raw_tag,question_prompt,max_marks
+QB_2001,Shiksha,Logic Building,logic arrays mid,  Implement a production-ready solution for Logic Arrays.  ,20
+QB_2002,Shiksha,Backend Dev,node_express,Debug the memory leak / bottleneck in this Node Express snippet.,10
+QB_2003,Shiksha,Backend Dev,  node-express-medium  ,Implement a production-ready solution for Node Express.,5
+QB_2004,DSA Yatra,Binary Search,binarysearch basic Junior,Explain the time complexity and edge cases of Binarysearch Basic.,20
+QB_2005,DSA Yatra,Sliding Window,SLIDINGWINDOW SUBSTR-ENTRY,  Compare two architectural approaches for Slidingwindow Substr.  ,5
+QB_2006,DSA Yatra,Two Pointers,TWOPOINTERS WATER JR,Implement a production-ready solution for Twopointers Water.,15
+QB_2007,Shiksha,JS Basics,js-eventloop mid,  Predict the console/runtime output for this Js Eventloop problem.  ,20
+QB_2008,DSA Yatra,Two Pointers,twopointers palindrome medium,  Predict the console/runtime output for this Twopointers Palindrome problem.  ,5
+QB_2009,OnCampus,DBMS & SQL,SQL-JOINS_JUNIOR,Implement a production-ready solution for Sql Joins.,10
+QB_2010,Shiksha,JS Basics,JS CLOSURE JR,Implement a production-ready solution for Js Closure.,15
+QB_2011,Interview Prep,React Q&A,  REACT REDUX JR  ,Optimize the query/algorithm performance for React Redux.,10
+QB_2012,DSA Yatra,Two Pointers,  TWOPOINTERS-WATER MID  ,  Implement a production-ready solution for Twopointers Water.  ,10
+QB_2013,OnCampus,Operating Systems,os deadlock,Debug the memory leak / bottleneck in this Os Deadlock snippet.,20
+QB_2014,Interview Prep,React Q&A,react redux_JR,Explain the time complexity and edge cases of React Redux.,20
+QB_2015,OnCampus,DBMS & SQL,  SQL INDEXING  ,Optimize the query/algorithm performance for Sql Indexing.,5
+QB_2016,OnCampus,DBMS & SQL,  sql_joins entry  ,Compare two architectural approaches for Sql Joins.,20
+QB_2017,Shiksha,Backend Dev,node-express,Explain the time complexity and edge cases of Node Express.,20
+QB_2018,DSA Yatra,Arrays & Hashing,  arrays twosum-mid  ,Debug the memory leak / bottleneck in this Arrays Twosum snippet.,20
+QB_2019,OnCampus,Computer Networks,  CN_HTTP_JR  ,Explain the time complexity and edge cases of Cn Http.,20
+QB_2020,DSA Yatra,Binary Search,BINARYSEARCH-ROTATED,Predict the console/runtime output for this Binarysearch Rotated problem.,20
+QB_2021,Interview Prep,JavaScript Q&A,  JS HOISTING-JR  ,Debug the memory leak / bottleneck in this Js Hoisting snippet.,20
+QB_2022,Shiksha,React Interview,  react-vdom Mid  ,Predict the console/runtime output for this React Vdom problem.,10
+QB_2023,OnCampus,Quantitative Aptitude,APTITUDE-PERMUTATION-JR,Optimize the query/algorithm performance for Aptitude Permutation.,15
+QB_2024,DSA Yatra,Two Pointers,TWOPOINTERS PALINDROME-JR,Implement a production-ready solution for Twopointers Palindrome.,10
+QB_2025,Shiksha,JS Basics,js eventloop_JR,Explain the time complexity and edge cases of Js Eventloop.,15
+QB_2026,OnCampus,Quantitative Aptitude,aptitude_permutation,Implement a production-ready solution for Aptitude Permutation.,20
+QB_2027,DSA Yatra,Arrays & Hashing,arrays anagram,Debug the memory leak / bottleneck in this Arrays Anagram snippet.,10
+QB_2028,Interview Prep,System Design,  sysdesign ratelimiter_Senior  ,Optimize the query/algorithm performance for Sysdesign Ratelimiter.,20
+QB_2029,DSA Yatra,Arrays & Hashing,ARRAYS_TOPK_JUNIOR,Predict the console/runtime output for this Arrays Topk problem.,5
+QB_2030,OnCampus,Quantitative Aptitude,APTITUDE PROBABILITY JR,Implement a production-ready solution for Aptitude Probability.,10
+QB_2031,Shiksha,JS Basics,js eventloop_entry,Explain the time complexity and edge cases of Js Eventloop.,20
+QB_2032,DSA Yatra,Arrays & Hashing,  ARRAYS_ANAGRAM MEDIUM  ,Optimize the query/algorithm performance for Arrays Anagram.,15
+QB_2033,Shiksha,Logic Building,logic_arrays_jr,Optimize the query/algorithm performance for Logic Arrays.,20
+QB_2034,Shiksha,React Interview,  react_hooks-entry  ,Debug the memory leak / bottleneck in this React Hooks snippet.,20
+QB_2035,Shiksha,React Interview,react-vdom,  Implement a production-ready solution for React Vdom.  ,5
+QB_2036,Interview Prep,JavaScript Q&A,js async,  Predict the console/runtime output for this Js Async problem.  ,20
+QB_2037,Interview Prep,JavaScript Q&A,js hoisting_JR,Compare two architectural approaches for Js Hoisting.,10
+QB_2038,Shiksha,JS Basics,  js eventloop entry  ,Optimize the query/algorithm performance for Js Eventloop.,15
+QB_2039,Shiksha,Logic Building,  logic arrays-MEDIUM  ,Predict the console/runtime output for this Logic Arrays problem.,15
+QB_2040,Shiksha,JS Basics,  js_promises_JR  ,Optimize the query/algorithm performance for Js Promises.,20
+QB_2041,OnCampus,Quantitative Aptitude,APTITUDE PERMUTATION JUNIOR,Implement a production-ready solution for Aptitude Permutation.,10
+QB_2042,Interview Prep,JavaScript Q&A,JS-HOISTING_JR,Debug the memory leak / bottleneck in this Js Hoisting snippet.,5
+QB_2043,Shiksha,Backend Dev,  node express-MEDIUM  ,Debug the memory leak / bottleneck in this Node Express snippet.,15
+QB_2044,OnCampus,Quantitative Aptitude,APTITUDE-PERMUTATION_ENTRY,Debug the memory leak / bottleneck in this Aptitude Permutation snippet.,20
+QB_2045,Shiksha,JS Basics,js-eventloop Junior,Predict the console/runtime output for this Js Eventloop problem.,20
+QB_2046,Shiksha,JS Basics,  js closure  ,Optimize the query/algorithm performance for Js Closure.,20
+QB_2047,OnCampus,Computer Networks,cn_http-entry,Predict the console/runtime output for this Cn Http problem.,15
+QB_2048,Interview Prep,JavaScript Q&A,js-async jr,Debug the memory leak / bottleneck in this Js Async snippet.,5
+QB_2049,Shiksha,React Interview,REACT-STATE_JR,Implement a production-ready solution for React State.,10
+QB_2050,DSA Yatra,Arrays & Hashing,arrays topk entry,Predict the console/runtime output for this Arrays Topk problem.,10
+QB_2051,DSA Yatra,Two Pointers,twopointers_palindrome_jr,  Debug the memory leak / bottleneck in this Twopointers Palindrome snippet.  ,15
+QB_2052,Shiksha,Logic Building,LOGIC LOOPS-JR,Optimize the query/algorithm performance for Logic Loops.,15
+QB_2053,Shiksha,JS Basics,js promises-medium,  Compare two architectural approaches for Js Promises.  ,10
+QB_2054,Interview Prep,JavaScript Q&A,JS_HOISTING-MID,Implement a production-ready solution for Js Hoisting.,10
+QB_2055,Shiksha,JS Basics,  js_eventloop Junior  ,Debug the memory leak / bottleneck in this Js Eventloop snippet.,5
+QB_2056,Shiksha,Backend Dev,  NODE-EXPRESS JUNIOR  ,Optimize the query/algorithm performance for Node Express.,10
+QB_2057,Shiksha,JS Basics,  JS CLOSURE JUNIOR  ,  Explain the time complexity and edge cases of Js Closure.  ,20
+QB_2058,DSA Yatra,Binary Search,binarysearch-rotated_mid,  Predict the console/runtime output for this Binarysearch Rotated problem.  ,10
+QB_2059,Interview Prep,JavaScript Q&A,  js-async  ,  Explain the time complexity and edge cases of Js Async.  ,20
+QB_2060,OnCampus,Quantitative Aptitude,  aptitude probability JR  ,  Compare two architectural approaches for Aptitude Probability.  ,5
+QB_2061,DSA Yatra,Arrays & Hashing,  arrays_anagram-Mid  ,Predict the console/runtime output for this Arrays Anagram problem.,15
+QB_2062,DSA Yatra,Arrays & Hashing,  arrays_topk  ,  Compare two architectural approaches for Arrays Topk.  ,5
+QB_2063,OnCampus,Quantitative Aptitude,APTITUDE_PROBABILITY,Compare two architectural approaches for Aptitude Probability.,20
+QB_2064,DSA Yatra,Arrays & Hashing,arrays twosum_MEDIUM,Debug the memory leak / bottleneck in this Arrays Twosum snippet.,15
+QB_2065,Shiksha,React Interview,  REACT_VDOM-JR  ,  Compare two architectural approaches for React Vdom.  ,15
+QB_2066,OnCampus,Computer Networks,  cn-tcpip  ,Predict the console/runtime output for this Cn Tcpip problem.,5
+QB_2067,DSA Yatra,Two Pointers,  TWOPOINTERS PALINDROME JR  ,Debug the memory leak / bottleneck in this Twopointers Palindrome snippet.,10
+QB_2068,Shiksha,React Interview,react_vdom-JR,Predict the console/runtime output for this React Vdom problem.,15
+QB_2069,Interview Prep,System Design,sysdesign-ratelimiter senior,Predict the console/runtime output for this Sysdesign Ratelimiter problem.,5
+QB_2070,Interview Prep,System Design,  sysdesign_caching-SR  ,Debug the memory leak / bottleneck in this Sysdesign Caching snippet.,15
+QB_2071,Shiksha,JS Basics,JS-CLOSURE JUNIOR,Optimize the query/algorithm performance for Js Closure.,5
+QB_2072,Shiksha,JS Basics,js_eventloop_Mid,Debug the memory leak / bottleneck in this Js Eventloop snippet.,15
+QB_2073,OnCampus,Operating Systems,  OS_SCHEDULING  ,Implement a production-ready solution for Os Scheduling.,5
+QB_2074,Interview Prep,React Q&A,react-lifecycle_medium,Compare two architectural approaches for React Lifecycle.,10
+QB_2075,OnCampus,DBMS & SQL,SQL_JOINS_JR,Optimize the query/algorithm performance for Sql Joins.,15
+QB_2076,Shiksha,JS Basics,  JS-CLOSURE MEDIUM  ,Implement a production-ready solution for Js Closure.,15
+QB_2077,Shiksha,Backend Dev,node express-mid,Implement a production-ready solution for Node Express.,10
+QB_2078,DSA Yatra,Binary Search,binarysearch_rotated-entry,  Compare two architectural approaches for Binarysearch Rotated.  ,5
+QB_2079,DSA Yatra,Arrays & Hashing,arrays_anagram MEDIUM,  Debug the memory leak / bottleneck in this Arrays Anagram snippet.  ,5
+QB_2080,DSA Yatra,Arrays & Hashing,ARRAYS-ANAGRAM MEDIUM,  Explain the time complexity and edge cases of Arrays Anagram.  ,20
+QB_2081,DSA Yatra,Binary Search,BINARYSEARCH-ROTATED_MEDIUM,  Implement a production-ready solution for Binarysearch Rotated.  ,5
+QB_2082,DSA Yatra,Binary Search,binarysearch_rotated_Mid,Optimize the query/algorithm performance for Binarysearch Rotated.,10
+QB_2083,Shiksha,React Interview,  REACT-HOOKS-MEDIUM  ,  Optimize the query/algorithm performance for React Hooks.  ,20
+QB_2084,DSA Yatra,Sliding Window,slidingwindow_max,Predict the console/runtime output for this Slidingwindow Max problem.,15
+QB_2085,Interview Prep,JavaScript Q&A,  js hoisting_Junior  ,Debug the memory leak / bottleneck in this Js Hoisting snippet.,5
+QB_2086,DSA Yatra,Arrays & Hashing,ARRAYS_ANAGRAM_JR,Debug the memory leak / bottleneck in this Arrays Anagram snippet.,5
+QB_2087,Interview Prep,JavaScript Q&A,js-hoisting_MEDIUM,Optimize the query/algorithm performance for Js Hoisting.,20
+QB_2088,OnCampus,Computer Networks,cn_tcpip_Junior,Explain the time complexity and edge cases of Cn Tcpip.,15
+QB_2089,Interview Prep,React Q&A,REACT-LIFECYCLE,Optimize the query/algorithm performance for React Lifecycle.,20
+QB_2090,DSA Yatra,Binary Search,BINARYSEARCH_ROTATED_MID,Compare two architectural approaches for Binarysearch Rotated.,5
+QB_2091,OnCampus,Operating Systems,  os_deadlock-entry  ,Compare two architectural approaches for Os Deadlock.,10
+QB_2092,DSA Yatra,Arrays & Hashing,  arrays-twosum_Mid  ,Optimize the query/algorithm performance for Arrays Twosum.,5
+QB_2093,DSA Yatra,Arrays & Hashing,arrays_twosum JR,Optimize the query/algorithm performance for Arrays Twosum.,5
+QB_2094,Interview Prep,JavaScript Q&A,js_hoisting MEDIUM,Implement a production-ready solution for Js Hoisting.,15
+QB_2095,OnCampus,Operating Systems,OS SCHEDULING-JUNIOR,Debug the memory leak / bottleneck in this Os Scheduling snippet.,5
+QB_2096,DSA Yatra,Binary Search,  binarysearch_rotated  ,  Predict the console/runtime output for this Binarysearch Rotated problem.  ,20
+QB_2097,Shiksha,React Interview,react-vdom Junior,Implement a production-ready solution for React Vdom.,5
+QB_2098,DSA Yatra,Two Pointers,twopointers palindrome_Junior,  Compare two architectural approaches for Twopointers Palindrome.  ,10
+QB_2099,DSA Yatra,Arrays & Hashing,arrays twosum_Junior,Compare two architectural approaches for Arrays Twosum.,15
+QB_2100,OnCampus,Operating Systems,os scheduling,Implement a production-ready solution for Os Scheduling.,10
+QB_2101,Shiksha,Backend Dev,NODE-REST_JR,Predict the console/runtime output for this Node Rest problem.,15
+QB_2102,Shiksha,JS Basics,JS-EVENTLOOP_MEDIUM,  Compare two architectural approaches for Js Eventloop.  ,10
+QB_2103,OnCampus,Computer Networks,cn http-entry,  Debug the memory leak / bottleneck in this Cn Http snippet.  ,5
+QB_2104,DSA Yatra,Arrays & Hashing,arrays-topk_mid,Optimize the query/algorithm performance for Arrays Topk.,10
+QB_2105,Shiksha,React Interview,REACT-STATE_ENTRY,Optimize the query/algorithm performance for React State.,5
+QB_2106,Shiksha,JS Basics,js-eventloop-medium,Optimize the query/algorithm performance for Js Eventloop.,20
+QB_2107,Shiksha,React Interview,  REACT VDOM_MID  ,Optimize the query/algorithm performance for React Vdom.,20
+QB_2108,Shiksha,JS Basics,js-eventloop JR,  Predict the console/runtime output for this Js Eventloop problem.  ,10
+QB_2109,Shiksha,Backend Dev,node express mid,Implement a production-ready solution for Node Express.,5
+QB_2110,DSA Yatra,Binary Search,binarysearch rotated mid,Predict the console/runtime output for this Binarysearch Rotated problem.,20
+QB_2111,DSA Yatra,Sliding Window,  SLIDINGWINDOW-SUBSTR_JR  ,Explain the time complexity and edge cases of Slidingwindow Substr.,5
+QB_2112,OnCampus,Operating Systems,  os_scheduling-entry  ,  Optimize the query/algorithm performance for Os Scheduling.  ,20
+QB_2113,Interview Prep,React Q&A,  react redux-Junior  ,  Compare two architectural approaches for React Redux.  ,10
+QB_2114,Shiksha,JS Basics,js-closure_mid,Predict the console/runtime output for this Js Closure problem.,5
+QB_2115,OnCampus,DBMS & SQL,sql_joins_Junior,Optimize the query/algorithm performance for Sql Joins.,5
+QB_2116,OnCampus,Computer Networks,cn tcpip_JR,Compare two architectural approaches for Cn Tcpip.,10
+QB_2117,DSA Yatra,Sliding Window,slidingwindow_substr_MEDIUM,Explain the time complexity and edge cases of Slidingwindow Substr.,5
+QB_2118,DSA Yatra,Two Pointers,  TWOPOINTERS_WATER MID  ,Debug the memory leak / bottleneck in this Twopointers Water snippet.,15
+QB_2119,DSA Yatra,Two Pointers,twopointers_palindrome-MEDIUM,Explain the time complexity and edge cases of Twopointers Palindrome.,15
+QB_2120,Interview Prep,JavaScript Q&A,js async entry,Explain the time complexity and edge cases of Js Async.,20
+QB_2121,DSA Yatra,Arrays & Hashing,  arrays_topk-Mid  ,  Compare two architectural approaches for Arrays Topk.  ,5
+QB_2122,Shiksha,Backend Dev,node_rest_medium,  Predict the console/runtime output for this Node Rest problem.  ,20
+QB_2123,DSA Yatra,Arrays & Hashing,arrays topk-MEDIUM,Compare two architectural approaches for Arrays Topk.,15
+QB_2124,Shiksha,Backend Dev,  node-rest mid  ,  Predict the console/runtime output for this Node Rest problem.  ,15
+QB_2125,Interview Prep,React Q&A,  react lifecycle Junior  ,  Compare two architectural approaches for React Lifecycle.  ,10
+QB_2126,OnCampus,Quantitative Aptitude,aptitude-probability-JR,Explain the time complexity and edge cases of Aptitude Probability.,15
+QB_2127,Interview Prep,JavaScript Q&A,js async mid,Implement a production-ready solution for Js Async.,10
+QB_2128,OnCampus,Operating Systems,  os deadlock  ,  Implement a production-ready solution for Os Deadlock.  ,20
+QB_2129,Shiksha,JS Basics,js promises,  Predict the console/runtime output for this Js Promises problem.  ,5
+QB_2130,Shiksha,JS Basics,js eventloop JR,Compare two architectural approaches for Js Eventloop.,5
+QB_2131,Shiksha,React Interview,react state_jr,Implement a production-ready solution for React State.,10
+QB_2132,OnCampus,Operating Systems,OS-SCHEDULING JR,Explain the time complexity and edge cases of Os Scheduling.,15
+QB_2133,Shiksha,React Interview,  react-hooks entry  ,Predict the console/runtime output for this React Hooks problem.,5
+QB_2134,Shiksha,Backend Dev,  node-rest  ,Predict the console/runtime output for this Node Rest problem.,10
+QB_2135,Interview Prep,System Design,sysdesign_urlshortener-Senior,Predict the console/runtime output for this Sysdesign Urlshortener problem.,5
+QB_2136,OnCampus,Computer Networks,cn-http-jr,Debug the memory leak / bottleneck in this Cn Http snippet.,20
+QB_2137,Interview Prep,JavaScript Q&A,js_async_jr,Optimize the query/algorithm performance for Js Async.,20
+QB_2138,Shiksha,Backend Dev,node_rest_MEDIUM,Implement a production-ready solution for Node Rest.,20
+QB_2139,DSA Yatra,Sliding Window,  slidingwindow-max entry  ,Debug the memory leak / bottleneck in this Slidingwindow Max snippet.,15
+QB_2140,DSA Yatra,Two Pointers,twopointers-water entry,  Compare two architectural approaches for Twopointers Water.  ,20
+QB_2141,Shiksha,Backend Dev,  node-rest-mid  ,Predict the console/runtime output for this Node Rest problem.,10
+QB_2142,OnCampus,Computer Networks,CN HTTP,Implement a production-ready solution for Cn Http.,20
+QB_2143,DSA Yatra,Sliding Window,  slidingwindow substr-MEDIUM  ,Compare two architectural approaches for Slidingwindow Substr.,10
+QB_2144,Interview Prep,System Design,  sysdesign urlshortener-sr  ,Optimize the query/algorithm performance for Sysdesign Urlshortener.,15
+QB_2145,DSA Yatra,Binary Search,  BINARYSEARCH-BASIC_MID  ,Debug the memory leak / bottleneck in this Binarysearch Basic snippet.,15
+QB_2146,Shiksha,JS Basics,js closure mid,  Debug the memory leak / bottleneck in this Js Closure snippet.  ,20
+QB_2147,OnCampus,DBMS & SQL,SQL_JOINS ENTRY,Explain the time complexity and edge cases of Sql Joins.,15
+QB_2148,DSA Yatra,Binary Search,binarysearch basic-Junior,  Explain the time complexity and edge cases of Binarysearch Basic.  ,10
+QB_2149,Interview Prep,React Q&A,react lifecycle JR,  Predict the console/runtime output for this React Lifecycle problem.  ,15
+QB_2150,Shiksha,React Interview,REACT HOOKS,Debug the memory leak / bottleneck in this React Hooks snippet.,20
+QB_2151,Interview Prep,React Q&A,react_lifecycle_entry,  Optimize the query/algorithm performance for React Lifecycle.  ,20
+QB_2152,Interview Prep,System Design,sysdesign urlshortener sr,Predict the console/runtime output for this Sysdesign Urlshortener problem.,5
+QB_2153,Interview Prep,System Design,sysdesign urlshortener Senior,  Compare two architectural approaches for Sysdesign Urlshortener.  ,10
+QB_2154,Shiksha,JS Basics,  js_closure-mid  ,Implement a production-ready solution for Js Closure.,10
+QB_2155,DSA Yatra,Two Pointers,twopointers_palindrome,Optimize the query/algorithm performance for Twopointers Palindrome.,10
+QB_2156,DSA Yatra,Binary Search,binarysearch-rotated medium,Implement a production-ready solution for Binarysearch Rotated.,15
+QB_2157,DSA Yatra,Binary Search,binarysearch basic medium,Debug the memory leak / bottleneck in this Binarysearch Basic snippet.,10
+QB_2158,DSA Yatra,Arrays & Hashing,arrays twosum Junior,Debug the memory leak / bottleneck in this Arrays Twosum snippet.,15
+QB_2159,Shiksha,Backend Dev,node-express_MEDIUM,Implement a production-ready solution for Node Express.,15
+QB_2160,Interview Prep,React Q&A,react-lifecycle_entry,  Implement a production-ready solution for React Lifecycle.  ,15
+QB_2161,DSA Yatra,Binary Search,  binarysearch_basic-entry  ,  Implement a production-ready solution for Binarysearch Basic.  ,10
+QB_2162,Interview Prep,JavaScript Q&A,js-hoisting-jr,Explain the time complexity and edge cases of Js Hoisting.,10
+QB_2163,Shiksha,JS Basics,js_closure_Junior,Compare two architectural approaches for Js Closure.,10
+QB_2164,OnCampus,DBMS & SQL,sql joins_entry,Explain the time complexity and edge cases of Sql Joins.,10
+QB_2165,DSA Yatra,Binary Search,binarysearch_basic-mid,Explain the time complexity and edge cases of Binarysearch Basic.,20
+QB_2166,OnCampus,Operating Systems,os deadlock Junior,  Explain the time complexity and edge cases of Os Deadlock.  ,5
+QB_2167,DSA Yatra,Arrays & Hashing,arrays twosum MEDIUM,Implement a production-ready solution for Arrays Twosum.,20
+QB_2168,Shiksha,Backend Dev,  node-express_jr  ,Debug the memory leak / bottleneck in this Node Express snippet.,5
+QB_2169,OnCampus,DBMS & SQL,SQL INDEXING ENTRY,Predict the console/runtime output for this Sql Indexing problem.,20
+QB_2170,OnCampus,Computer Networks,  cn http  ,  Explain the time complexity and edge cases of Cn Http.  ,10
+QB_2171,DSA Yatra,Sliding Window,  SLIDINGWINDOW SUBSTR-JUNIOR  ,Debug the memory leak / bottleneck in this Slidingwindow Substr snippet.,15
+QB_2172,Interview Prep,System Design,sysdesign_urlshortener_sr,Explain the time complexity and edge cases of Sysdesign Urlshortener.,20
+QB_2173,DSA Yatra,Arrays & Hashing,arrays-twosum JR,Optimize the query/algorithm performance for Arrays Twosum.,5
+QB_2174,Interview Prep,JavaScript Q&A,  js hoisting entry  ,  Compare two architectural approaches for Js Hoisting.  ,15
+QB_2175,DSA Yatra,Two Pointers,twopointers_palindrome,Optimize the query/algorithm performance for Twopointers Palindrome.,10
+QB_2176,Interview Prep,React Q&A,react_lifecycle mid,Explain the time complexity and edge cases of React Lifecycle.,5
+QB_2177,Shiksha,JS Basics,JS_PROMISES MID,Predict the console/runtime output for this Js Promises problem.,10
+QB_2178,Interview Prep,React Q&A,react_lifecycle-JR,Explain the time complexity and edge cases of React Lifecycle.,20
+QB_2179,DSA Yatra,Sliding Window,slidingwindow_max jr,  Optimize the query/algorithm performance for Slidingwindow Max.  ,15
+QB_2180,OnCampus,Computer Networks,  cn-http Junior  ,  Optimize the query/algorithm performance for Cn Http.  ,5
+QB_2181,Shiksha,JS Basics,js eventloop_jr,Optimize the query/algorithm performance for Js Eventloop.,20
+QB_2182,DSA Yatra,Arrays & Hashing,arrays topk_MEDIUM,Optimize the query/algorithm performance for Arrays Topk.,10
+QB_2183,Interview Prep,JavaScript Q&A,js hoisting-mid,Implement a production-ready solution for Js Hoisting.,10
+QB_2184,OnCampus,Quantitative Aptitude,aptitude-permutation_jr,Compare two architectural approaches for Aptitude Permutation.,10
+QB_2185,Shiksha,Backend Dev,  node rest-medium  ,Optimize the query/algorithm performance for Node Rest.,5
+QB_2186,OnCampus,Computer Networks,cn_tcpip JR,  Explain the time complexity and edge cases of Cn Tcpip.  ,5
+QB_2187,Shiksha,React Interview,react_hooks_mid,  Explain the time complexity and edge cases of React Hooks.  ,5
+QB_2188,DSA Yatra,Two Pointers,  twopointers water Junior  ,  Explain the time complexity and edge cases of Twopointers Water.  ,15
+QB_2189,Shiksha,Logic Building,  logic_arrays  ,Optimize the query/algorithm performance for Logic Arrays.,10
+QB_2190,DSA Yatra,Arrays & Hashing,  arrays-twosum  ,Explain the time complexity and edge cases of Arrays Twosum.,10
+QB_2191,Interview Prep,JavaScript Q&A,js_hoisting JR,Optimize the query/algorithm performance for Js Hoisting.,15
+QB_2192,Interview Prep,React Q&A,  REACT REDUX-JR  ,Predict the console/runtime output for this React Redux problem.,10
+QB_2193,DSA Yatra,Arrays & Hashing,arrays_twosum_Junior,Compare two architectural approaches for Arrays Twosum.,10
+QB_2194,DSA Yatra,Arrays & Hashing,  ARRAYS-TOPK-ENTRY  ,Compare two architectural approaches for Arrays Topk.,5
+QB_2195,DSA Yatra,Binary Search,  binarysearch_basic-Mid  ,  Predict the console/runtime output for this Binarysearch Basic problem.  ,5
+QB_2196,Shiksha,Logic Building,  logic_arrays_Mid  ,Debug the memory leak / bottleneck in this Logic Arrays snippet.,5
+QB_2197,Shiksha,Logic Building,logic-loops jr,Implement a production-ready solution for Logic Loops.,10
+QB_2198,DSA Yatra,Two Pointers,  TWOPOINTERS-WATER  ,Compare two architectural approaches for Twopointers Water.,15
+QB_2199,DSA Yatra,Arrays & Hashing,arrays twosum entry,Optimize the query/algorithm performance for Arrays Twosum.,15
+QB_2200,Shiksha,Logic Building,  logic loops_entry  ,  Optimize the query/algorithm performance for Logic Loops.  ,15
+QB_2201,DSA Yatra,Binary Search,BINARYSEARCH_BASIC,Implement a production-ready solution for Binarysearch Basic.,20
+QB_2202,Interview Prep,System Design,sysdesign-ratelimiter senior,Debug the memory leak / bottleneck in this Sysdesign Ratelimiter snippet.,20
+QB_2203,Interview Prep,React Q&A,  react_redux_MEDIUM  ,  Implement a production-ready solution for React Redux.  ,20
+QB_2204,Shiksha,Logic Building,  logic_loops mid  ,  Optimize the query/algorithm performance for Logic Loops.  ,5
+QB_2205,DSA Yatra,Two Pointers,TWOPOINTERS-PALINDROME-JUNIOR,Predict the console/runtime output for this Twopointers Palindrome problem.,5
+QB_2206,Interview Prep,JavaScript Q&A,js_async,  Explain the time complexity and edge cases of Js Async.  ,20
+QB_2207,Shiksha,JS Basics,js-closure,  Debug the memory leak / bottleneck in this Js Closure snippet.  ,20
+QB_2208,OnCampus,Computer Networks,CN-TCPIP-JR,Predict the console/runtime output for this Cn Tcpip problem.,15
+QB_2209,Shiksha,Backend Dev,node express_jr,Implement a production-ready solution for Node Express.,10
+QB_2210,DSA Yatra,Arrays & Hashing,arrays_twosum jr,  Explain the time complexity and edge cases of Arrays Twosum.  ,20
+QB_2211,DSA Yatra,Arrays & Hashing,arrays_topk-JR,Explain the time complexity and edge cases of Arrays Topk.,20
+QB_2212,Interview Prep,JavaScript Q&A,JS HOISTING MID,Optimize the query/algorithm performance for Js Hoisting.,20
+QB_2213,Shiksha,Backend Dev,node-express jr,Predict the console/runtime output for this Node Express problem.,10
+QB_2214,OnCampus,Quantitative Aptitude,aptitude probability-jr,Optimize the query/algorithm performance for Aptitude Probability.,5
+QB_2215,DSA Yatra,Arrays & Hashing,  arrays-twosum  ,Compare two architectural approaches for Arrays Twosum.,15
+QB_2216,DSA Yatra,Arrays & Hashing,arrays_topk Junior,  Debug the memory leak / bottleneck in this Arrays Topk snippet.  ,20
+QB_2217,Shiksha,Logic Building,logic-arrays entry,Compare two architectural approaches for Logic Arrays.,15
+QB_2218,Shiksha,JS Basics,js_promises_entry,Compare two architectural approaches for Js Promises.,20
+QB_2219,Shiksha,JS Basics,JS_EVENTLOOP-MEDIUM,Implement a production-ready solution for Js Eventloop.,10
+QB_2220,OnCampus,DBMS & SQL,  SQL INDEXING_ENTRY  ,Debug the memory leak / bottleneck in this Sql Indexing snippet.,15
+QB_2221,Shiksha,React Interview,react-hooks-mid,Predict the console/runtime output for this React Hooks problem.,5
+QB_2222,Shiksha,JS Basics,js eventloop mid,  Compare two architectural approaches for Js Eventloop.  ,20
+QB_2223,DSA Yatra,Arrays & Hashing,arrays-topk,Predict the console/runtime output for this Arrays Topk problem.,20
+QB_2224,Shiksha,React Interview,  REACT-HOOKS_ENTRY  ,Implement a production-ready solution for React Hooks.,20
+QB_2225,DSA Yatra,Arrays & Hashing,  ARRAYS TWOSUM_JR  ,Optimize the query/algorithm performance for Arrays Twosum.,10
+QB_2226,DSA Yatra,Sliding Window,  slidingwindow-max_Junior  ,Predict the console/runtime output for this Slidingwindow Max problem.,15
+QB_2227,DSA Yatra,Two Pointers,TWOPOINTERS PALINDROME MEDIUM,Debug the memory leak / bottleneck in this Twopointers Palindrome snippet.,10
+QB_2228,DSA Yatra,Sliding Window,SLIDINGWINDOW SUBSTR_JUNIOR,Optimize the query/algorithm performance for Slidingwindow Substr.,10
+QB_2229,DSA Yatra,Arrays & Hashing,arrays anagram_medium,Implement a production-ready solution for Arrays Anagram.,10
+QB_2230,Interview Prep,React Q&A,react_lifecycle mid,Compare two architectural approaches for React Lifecycle.,5
+QB_2231,OnCampus,Computer Networks,CN HTTP-JR,  Optimize the query/algorithm performance for Cn Http.  ,20
+QB_2232,OnCampus,Operating Systems,os deadlock_jr,Compare two architectural approaches for Os Deadlock.,20
+QB_2233,DSA Yatra,Binary Search,binarysearch-basic medium,Optimize the query/algorithm performance for Binarysearch Basic.,5
+QB_2234,OnCampus,Operating Systems,OS-SCHEDULING-ENTRY,Optimize the query/algorithm performance for Os Scheduling.,20
+QB_2235,OnCampus,DBMS & SQL,  SQL JOINS-JR  ,Predict the console/runtime output for this Sql Joins problem.,10
+QB_2236,DSA Yatra,Two Pointers,twopointers palindrome_MEDIUM,  Predict the console/runtime output for this Twopointers Palindrome problem.  ,5
+QB_2237,DSA Yatra,Sliding Window,SLIDINGWINDOW-SUBSTR_ENTRY,  Optimize the query/algorithm performance for Slidingwindow Substr.  ,15
+QB_2238,DSA Yatra,Arrays & Hashing,arrays twosum Mid,Compare two architectural approaches for Arrays Twosum.,20
+QB_2239,DSA Yatra,Arrays & Hashing,ARRAYS-ANAGRAM-MEDIUM,Debug the memory leak / bottleneck in this Arrays Anagram snippet.,10
+QB_2240,OnCampus,DBMS & SQL,  SQL-INDEXING  ,Predict the console/runtime output for this Sql Indexing problem.,20
+QB_2241,Shiksha,Logic Building,logic arrays-Junior,Explain the time complexity and edge cases of Logic Arrays.,10
+QB_2242,DSA Yatra,Two Pointers,  TWOPOINTERS_PALINDROME_MEDIUM  ,Debug the memory leak / bottleneck in this Twopointers Palindrome snippet.,5
+QB_2243,Interview Prep,System Design,  sysdesign-ratelimiter_Senior  ,Debug the memory leak / bottleneck in this Sysdesign Ratelimiter snippet.,20
+QB_2244,DSA Yatra,Binary Search,binarysearch_rotated medium,Explain the time complexity and edge cases of Binarysearch Rotated.,20
+QB_2245,Interview Prep,JavaScript Q&A,js-async entry,  Debug the memory leak / bottleneck in this Js Async snippet.  ,15
+QB_2246,Shiksha,React Interview,  react-vdom medium  ,  Predict the console/runtime output for this React Vdom problem.  ,20
+QB_2247,DSA Yatra,Two Pointers,twopointers-water MEDIUM,Implement a production-ready solution for Twopointers Water.,20
+QB_2248,Shiksha,Backend Dev,node-express_Mid,Debug the memory leak / bottleneck in this Node Express snippet.,20
+QB_2249,Shiksha,React Interview,react-state JR,Optimize the query/algorithm performance for React State.,20
+QB_2250,DSA Yatra,Sliding Window,  slidingwindow-substr mid  ,  Debug the memory leak / bottleneck in this Slidingwindow Substr snippet.  ,10
+QB_2251,DSA Yatra,Binary Search,binarysearch basic_Mid,Compare two architectural approaches for Binarysearch Basic.,5
+QB_2252,Interview Prep,System Design,sysdesign-ratelimiter SR,Explain the time complexity and edge cases of Sysdesign Ratelimiter.,20
+QB_2253,DSA Yatra,Binary Search,binarysearch-basic-MEDIUM,Implement a production-ready solution for Binarysearch Basic.,5
+QB_2254,DSA Yatra,Two Pointers,twopointers palindrome-medium,  Implement a production-ready solution for Twopointers Palindrome.  ,15
+QB_2255,Interview Prep,React Q&A,react_lifecycle-JR,Implement a production-ready solution for React Lifecycle.,15
+QB_2256,DSA Yatra,Binary Search,BINARYSEARCH BASIC_MID,Predict the console/runtime output for this Binarysearch Basic problem.,5
+QB_2257,Shiksha,React Interview,REACT STATE_JR,  Implement a production-ready solution for React State.  ,15
+QB_2258,OnCampus,Quantitative Aptitude,  aptitude-permutation_JR  ,Optimize the query/algorithm performance for Aptitude Permutation.,20
+QB_2259,Shiksha,JS Basics,JS_EVENTLOOP_JR,Debug the memory leak / bottleneck in this Js Eventloop snippet.,20
+QB_2260,DSA Yatra,Arrays & Hashing,  arrays_anagram mid  ,Optimize the query/algorithm performance for Arrays Anagram.,15
+QB_2261,OnCampus,Quantitative Aptitude,aptitude-probability,Implement a production-ready solution for Aptitude Probability.,15
+QB_2262,OnCampus,Quantitative Aptitude,aptitude permutation entry,Compare two architectural approaches for Aptitude Permutation.,5
+QB_2263,Shiksha,JS Basics,  js-closure-MEDIUM  ,Compare two architectural approaches for Js Closure.,20
+QB_2264,Shiksha,Logic Building,  logic_arrays Mid  ,  Debug the memory leak / bottleneck in this Logic Arrays snippet.  ,15
+QB_2265,Shiksha,Backend Dev,NODE-REST ENTRY,Compare two architectural approaches for Node Rest.,10
+QB_2266,DSA Yatra,Two Pointers,  TWOPOINTERS_WATER MID  ,  Explain the time complexity and edge cases of Twopointers Water.  ,10
+QB_2267,DSA Yatra,Binary Search,  binarysearch_rotated-MEDIUM  ,Explain the time complexity and edge cases of Binarysearch Rotated.,20
+QB_2268,Interview Prep,React Q&A,  REACT-REDUX-JR  ,  Explain the time complexity and edge cases of React Redux.  ,15
+QB_2269,DSA Yatra,Arrays & Hashing,arrays-twosum-JR,Explain the time complexity and edge cases of Arrays Twosum.,5
+QB_2270,Interview Prep,JavaScript Q&A,JS_ASYNC_JUNIOR,  Optimize the query/algorithm performance for Js Async.  ,20
+QB_2271,Interview Prep,JavaScript Q&A,  JS_ASYNC-JR  ,Explain the time complexity and edge cases of Js Async.,20
+QB_2272,DSA Yatra,Arrays & Hashing,  arrays anagram-entry  ,Implement a production-ready solution for Arrays Anagram.,15
+QB_2273,OnCampus,Operating Systems,OS_SCHEDULING JR,Predict the console/runtime output for this Os Scheduling problem.,20
+QB_2274,Shiksha,Backend Dev,NODE_EXPRESS-MID,Compare two architectural approaches for Node Express.,5
+QB_2275,DSA Yatra,Binary Search,  binarysearch-rotated_medium  ,Predict the console/runtime output for this Binarysearch Rotated problem.,10
+QB_2276,OnCampus,DBMS & SQL,SQL JOINS-JR,  Implement a production-ready solution for Sql Joins.  ,5
+QB_2277,OnCampus,Operating Systems,  os deadlock  ,Compare two architectural approaches for Os Deadlock.,20
+QB_2278,Shiksha,JS Basics,  JS_EVENTLOOP_MID  ,Implement a production-ready solution for Js Eventloop.,10
+QB_2279,DSA Yatra,Binary Search,binarysearch basic MEDIUM,Optimize the query/algorithm performance for Binarysearch Basic.,15
+QB_2280,Interview Prep,React Q&A,  react redux-Junior  ,Explain the time complexity and edge cases of React Redux.,5
+QB_2281,DSA Yatra,Arrays & Hashing,  ARRAYS_TWOSUM-JUNIOR  ,  Explain the time complexity and edge cases of Arrays Twosum.  ,15
+QB_2282,DSA Yatra,Binary Search,binarysearch_rotated-medium,Debug the memory leak / bottleneck in this Binarysearch Rotated snippet.,5
+QB_2283,OnCampus,Operating Systems,  OS-SCHEDULING_ENTRY  ,Optimize the query/algorithm performance for Os Scheduling.,5
+QB_2284,DSA Yatra,Sliding Window,slidingwindow substr-medium,  Debug the memory leak / bottleneck in this Slidingwindow Substr snippet.  ,5
+QB_2285,Interview Prep,System Design,SYSDESIGN_RATELIMITER-SR,  Explain the time complexity and edge cases of Sysdesign Ratelimiter.  ,20
+QB_2286,DSA Yatra,Arrays & Hashing,arrays topk-Mid,Predict the console/runtime output for this Arrays Topk problem.,20
+QB_2287,Shiksha,Logic Building,logic arrays_Junior,Explain the time complexity and edge cases of Logic Arrays.,5
+QB_2288,DSA Yatra,Binary Search,  binarysearch_rotated-jr  ,Explain the time complexity and edge cases of Binarysearch Rotated.,5
+QB_2289,DSA Yatra,Sliding Window,  slidingwindow max_entry  ,  Debug the memory leak / bottleneck in this Slidingwindow Max snippet.  ,15
+QB_2290,OnCampus,DBMS & SQL,sql_indexing_Junior,Implement a production-ready solution for Sql Indexing.,10
+QB_2291,Shiksha,React Interview,  react-vdom-JR  ,Optimize the query/algorithm performance for React Vdom.,15
+QB_2292,Shiksha,JS Basics,JS_CLOSURE JR,Predict the console/runtime output for this Js Closure problem.,20
+QB_2293,DSA Yatra,Sliding Window,  SLIDINGWINDOW-SUBSTR MID  ,Implement a production-ready solution for Slidingwindow Substr.,20
+QB_2294,Interview Prep,React Q&A,  REACT REDUX JR  ,Implement a production-ready solution for React Redux.,20
+QB_2295,Shiksha,JS Basics,  js_eventloop  ,  Implement a production-ready solution for Js Eventloop.  ,15
+QB_2296,OnCampus,Quantitative Aptitude,aptitude probability JR,Compare two architectural approaches for Aptitude Probability.,5
+QB_2297,Shiksha,Logic Building,  logic-arrays-mid  ,Debug the memory leak / bottleneck in this Logic Arrays snippet.,15
+QB_2298,OnCampus,Operating Systems,os-scheduling_JR,  Explain the time complexity and edge cases of Os Scheduling.  ,15
+QB_2299,OnCampus,Computer Networks,  cn_http  ,  Debug the memory leak / bottleneck in this Cn Http snippet.  ,10
+QB_2300,DSA Yatra,Arrays & Hashing,  ARRAYS ANAGRAM  ,  Implement a production-ready solution for Arrays Anagram.  ,20
+QB_2301,OnCampus,Quantitative Aptitude,APTITUDE PROBABILITY,  Compare two architectural approaches for Aptitude Probability.  ,10
+QB_2302,Shiksha,React Interview,  react-vdom-mid  ,Debug the memory leak / bottleneck in this React Vdom snippet.,5
+QB_2303,Interview Prep,System Design,  SYSDESIGN_URLSHORTENER-SR  ,Optimize the query/algorithm performance for Sysdesign Urlshortener.,10
+QB_2304,Shiksha,JS Basics,JS EVENTLOOP-MID,Predict the console/runtime output for this Js Eventloop problem.,20
+QB_2305,DSA Yatra,Sliding Window,slidingwindow-substr MEDIUM,Implement a production-ready solution for Slidingwindow Substr.,20
+QB_2306,Shiksha,React Interview,REACT-VDOM,Debug the memory leak / bottleneck in this React Vdom snippet.,20
+QB_2307,Shiksha,JS Basics,  JS-PROMISES_MEDIUM  ,  Predict the console/runtime output for this Js Promises problem.  ,5
+QB_2308,DSA Yatra,Arrays & Hashing,arrays_topk_entry,Predict the console/runtime output for this Arrays Topk problem.,20
+QB_2309,Shiksha,Backend Dev,NODE-EXPRESS_JR,  Debug the memory leak / bottleneck in this Node Express snippet.  ,20
+QB_2310,DSA Yatra,Binary Search,  binarysearch rotated-Mid  ,Debug the memory leak / bottleneck in this Binarysearch Rotated snippet.,5
+QB_2311,OnCampus,DBMS & SQL,sql-joins,Debug the memory leak / bottleneck in this Sql Joins snippet.,10
+QB_2312,Shiksha,Logic Building,logic-loops medium,Explain the time complexity and edge cases of Logic Loops.,15
+QB_2313,Interview Prep,System Design,sysdesign_ratelimiter Senior,Compare two architectural approaches for Sysdesign Ratelimiter.,10
+QB_2314,DSA Yatra,Sliding Window,  SLIDINGWINDOW-SUBSTR-MID  ,Predict the console/runtime output for this Slidingwindow Substr problem.,15
+QB_2315,Interview Prep,JavaScript Q&A,js-async_Junior,  Debug the memory leak / bottleneck in this Js Async snippet.  ,10
+QB_2316,Interview Prep,System Design,sysdesign_urlshortener-Senior,Explain the time complexity and edge cases of Sysdesign Urlshortener.,20
+QB_2317,Interview Prep,System Design,  sysdesign-urlshortener_SR  ,Optimize the query/algorithm performance for Sysdesign Urlshortener.,20
+QB_2318,Interview Prep,JavaScript Q&A,js hoisting Mid,Predict the console/runtime output for this Js Hoisting problem.,10
+QB_2319,Interview Prep,JavaScript Q&A,  js_async_Mid  ,  Implement a production-ready solution for Js Async.  ,5
+QB_2320,Interview Prep,React Q&A,  react_redux JR  ,  Predict the console/runtime output for this React Redux problem.  ,5
+QB_2321,DSA Yatra,Sliding Window,  slidingwindow-substr medium  ,  Debug the memory leak / bottleneck in this Slidingwindow Substr snippet.  ,5
+QB_2322,OnCampus,Computer Networks,  CN_HTTP_ENTRY  ,  Optimize the query/algorithm performance for Cn Http.  ,15
+QB_2323,OnCampus,Operating Systems,os-deadlock-jr,Implement a production-ready solution for Os Deadlock.,20
+QB_2324,DSA Yatra,Arrays & Hashing,arrays topk,Predict the console/runtime output for this Arrays Topk problem.,10
+QB_2325,Shiksha,React Interview,  react hooks-jr  ,  Explain the time complexity and edge cases of React Hooks.  ,10
+QB_2326,DSA Yatra,Arrays & Hashing,arrays-topk jr,Debug the memory leak / bottleneck in this Arrays Topk snippet.,20
+QB_2327,Interview Prep,React Q&A,  react-lifecycle JR  ,  Implement a production-ready solution for React Lifecycle.  ,15
+QB_2328,Shiksha,Logic Building,logic-loops JR,Predict the console/runtime output for this Logic Loops problem.,15
+QB_2329,DSA Yatra,Arrays & Hashing,arrays-twosum-jr,  Compare two architectural approaches for Arrays Twosum.  ,15
+QB_2330,Shiksha,JS Basics,js closure_jr,  Compare two architectural approaches for Js Closure.  ,5
+QB_2331,Shiksha,Logic Building,LOGIC-LOOPS-ENTRY,Compare two architectural approaches for Logic Loops.,15
+QB_2332,Shiksha,JS Basics,js_eventloop-MEDIUM,Implement a production-ready solution for Js Eventloop.,15
+QB_2333,DSA Yatra,Two Pointers,twopointers palindrome-medium,Implement a production-ready solution for Twopointers Palindrome.,5
+QB_2334,Shiksha,JS Basics,js_eventloop medium,Implement a production-ready solution for Js Eventloop.,20
+QB_2335,OnCampus,Computer Networks,cn_http JR,Predict the console/runtime output for this Cn Http problem.,20
+QB_2336,DSA Yatra,Arrays & Hashing,  arrays-twosum JR  ,Predict the console/runtime output for this Arrays Twosum problem.,10
+QB_2337,Shiksha,React Interview,react vdom-Mid,  Implement a production-ready solution for React Vdom.  ,5
+QB_2338,Interview Prep,React Q&A,  react lifecycle Mid  ,Debug the memory leak / bottleneck in this React Lifecycle snippet.,5
+QB_2339,Shiksha,JS Basics,  JS EVENTLOOP MEDIUM  ,Compare two architectural approaches for Js Eventloop.,5
+QB_2340,OnCampus,Operating Systems,os_deadlock,Explain the time complexity and edge cases of Os Deadlock.,10
+QB_2341,Interview Prep,System Design,SYSDESIGN_RATELIMITER-SR,Debug the memory leak / bottleneck in this Sysdesign Ratelimiter snippet.,15
+QB_2342,DSA Yatra,Two Pointers,twopointers palindrome JR,  Explain the time complexity and edge cases of Twopointers Palindrome.  ,20
+QB_2343,Shiksha,React Interview,react_vdom,Compare two architectural approaches for React Vdom.,15
+QB_2344,Interview Prep,React Q&A,REACT-REDUX JR,  Debug the memory leak / bottleneck in this React Redux snippet.  ,15
+QB_2345,DSA Yatra,Arrays & Hashing,arrays twosum JR,  Implement a production-ready solution for Arrays Twosum.  ,20
+QB_2346,OnCampus,Operating Systems,os scheduling entry,Implement a production-ready solution for Os Scheduling.,20
+QB_2347,OnCampus,DBMS & SQL,sql indexing,Predict the console/runtime output for this Sql Indexing problem.,5
+QB_2348,DSA Yatra,Arrays & Hashing,arrays_twosum,Predict the console/runtime output for this Arrays Twosum problem.,5
+QB_2349,Shiksha,Logic Building,  logic-loops-Mid  ,Debug the memory leak / bottleneck in this Logic Loops snippet.,15
+QB_2350,DSA Yatra,Arrays & Hashing,arrays topk MEDIUM,Implement a production-ready solution for Arrays Topk.,20
+QB_2351,Shiksha,Logic Building,  logic loops_medium  ,Optimize the query/algorithm performance for Logic Loops.,5
+QB_2352,Shiksha,Backend Dev,  node-express-MEDIUM  ,Implement a production-ready solution for Node Express.,10
+QB_2353,Interview Prep,React Q&A,REACT-LIFECYCLE MEDIUM,  Optimize the query/algorithm performance for React Lifecycle.  ,10
+QB_2354,Interview Prep,JavaScript Q&A,  js-hoisting-mid  ,Debug the memory leak / bottleneck in this Js Hoisting snippet.,15
+QB_2355,DSA Yatra,Two Pointers,  twopointers water_medium  ,Optimize the query/algorithm performance for Twopointers Water.,20
+QB_2356,Interview Prep,System Design,sysdesign-urlshortener sr,Debug the memory leak / bottleneck in this Sysdesign Urlshortener snippet.,15
+QB_2357,DSA Yatra,Arrays & Hashing,  arrays_twosum_jr  ,Optimize the query/algorithm performance for Arrays Twosum.,15
+QB_2358,Shiksha,Backend Dev,  node_rest-entry  ,Explain the time complexity and edge cases of Node Rest.,20
+QB_2359,Interview Prep,JavaScript Q&A,  js async Mid  ,Debug the memory leak / bottleneck in this Js Async snippet.,20
+QB_2360,DSA Yatra,Two Pointers,twopointers water jr,Implement a production-ready solution for Twopointers Water.,10
+QB_2361,Interview Prep,React Q&A,react_lifecycle MEDIUM,Implement a production-ready solution for React Lifecycle.,10
+QB_2362,Shiksha,Backend Dev,node-express-MEDIUM,Predict the console/runtime output for this Node Express problem.,10
+QB_2363,Interview Prep,React Q&A,react lifecycle-mid,Debug the memory leak / bottleneck in this React Lifecycle snippet.,15
+QB_2364,DSA Yatra,Arrays & Hashing,arrays topk_medium,Optimize the query/algorithm performance for Arrays Topk.,5
+QB_2365,DSA Yatra,Sliding Window,  slidingwindow-substr  ,Predict the console/runtime output for this Slidingwindow Substr problem.,5
+QB_2366,OnCampus,Quantitative Aptitude,  aptitude-probability-Junior  ,  Compare two architectural approaches for Aptitude Probability.  ,10
+QB_2367,OnCampus,Operating Systems,OS-SCHEDULING_JR,  Optimize the query/algorithm performance for Os Scheduling.  ,20
+QB_2368,Shiksha,Backend Dev,node-express Junior,  Explain the time complexity and edge cases of Node Express.  ,20
+QB_2369,Interview Prep,JavaScript Q&A,js hoisting_JR,Explain the time complexity and edge cases of Js Hoisting.,15
+QB_2370,Shiksha,JS Basics,  js closure  ,Optimize the query/algorithm performance for Js Closure.,10
+QB_2371,Interview Prep,React Q&A,  react redux-entry  ,  Debug the memory leak / bottleneck in this React Redux snippet.  ,5
+QB_2372,DSA Yatra,Arrays & Hashing,arrays twosum JR,Compare two architectural approaches for Arrays Twosum.,10
+QB_2373,DSA Yatra,Arrays & Hashing,  arrays twosum-medium  ,  Compare two architectural approaches for Arrays Twosum.  ,10
+QB_2374,Interview Prep,React Q&A,  react-redux Mid  ,Explain the time complexity and edge cases of React Redux.,5
+QB_2375,DSA Yatra,Arrays & Hashing,arrays_topk entry,Explain the time complexity and edge cases of Arrays Topk.,5
+QB_2376,Shiksha,JS Basics,JS_PROMISES_MID,Debug the memory leak / bottleneck in this Js Promises snippet.,10
+QB_2377,Shiksha,Logic Building,LOGIC_LOOPS_JR,Predict the console/runtime output for this Logic Loops problem.,10
+QB_2378,DSA Yatra,Two Pointers,TWOPOINTERS-PALINDROME,Explain the time complexity and edge cases of Twopointers Palindrome.,20
+QB_2379,Shiksha,Logic Building,logic_arrays_Mid,Debug the memory leak / bottleneck in this Logic Arrays snippet.,15
+QB_2380,Shiksha,React Interview,REACT-HOOKS,Compare two architectural approaches for React Hooks.,5
+QB_2381,Shiksha,JS Basics,js_closure-jr,Implement a production-ready solution for Js Closure.,5
+QB_2382,Interview Prep,React Q&A,react_redux_mid,Debug the memory leak / bottleneck in this React Redux snippet.,5
+QB_2383,Shiksha,React Interview,react-hooks_mid,Compare two architectural approaches for React Hooks.,5
+QB_2384,OnCampus,Quantitative Aptitude,APTITUDE-PROBABILITY-JR,Debug the memory leak / bottleneck in this Aptitude Probability snippet.,15
+QB_2385,Interview Prep,React Q&A,  react-redux_medium  ,Compare two architectural approaches for React Redux.,20
+QB_2386,Interview Prep,React Q&A,REACT REDUX JR,Implement a production-ready solution for React Redux.,5
+QB_2387,OnCampus,Quantitative Aptitude,aptitude-probability_jr,Predict the console/runtime output for this Aptitude Probability problem.,10
+QB_2388,Interview Prep,JavaScript Q&A,  js async entry  ,Optimize the query/algorithm performance for Js Async.,10
+QB_2389,DSA Yatra,Sliding Window,SLIDINGWINDOW SUBSTR_JR,Optimize the query/algorithm performance for Slidingwindow Substr.,10
+QB_2390,Interview Prep,JavaScript Q&A,JS ASYNC_MID,Debug the memory leak / bottleneck in this Js Async snippet.,20
+QB_2391,Shiksha,React Interview,  react_vdom  ,Implement a production-ready solution for React Vdom.,20
+QB_2392,OnCampus,Quantitative Aptitude,aptitude probability-Junior,Debug the memory leak / bottleneck in this Aptitude Probability snippet.,5
+QB_2393,DSA Yatra,Binary Search,binarysearch-rotated,  Implement a production-ready solution for Binarysearch Rotated.  ,20
+QB_2394,OnCampus,Computer Networks,cn_tcpip-JR,Explain the time complexity and edge cases of Cn Tcpip.,5
+QB_2395,Shiksha,React Interview,REACT HOOKS-MEDIUM,Explain the time complexity and edge cases of React Hooks.,15
+QB_2396,DSA Yatra,Binary Search,binarysearch_rotated Junior,Debug the memory leak / bottleneck in this Binarysearch Rotated snippet.,10
+QB_2397,OnCampus,Quantitative Aptitude,aptitude probability entry,Optimize the query/algorithm performance for Aptitude Probability.,20
+QB_2398,Shiksha,React Interview,  react-vdom-Mid  ,Debug the memory leak / bottleneck in this React Vdom snippet.,15
+QB_2399,Interview Prep,React Q&A,react-redux-jr,Optimize the query/algorithm performance for React Redux.,5
+QB_2400,Shiksha,Backend Dev,  node_rest-Junior  ,Implement a production-ready solution for Node Rest.,10
+QB_2401,Interview Prep,React Q&A,  react lifecycle_jr  ,Optimize the query/algorithm performance for React Lifecycle.,20
+QB_2402,DSA Yatra,Sliding Window,SLIDINGWINDOW_MAX,  Compare two architectural approaches for Slidingwindow Max.  ,5
+QB_2403,DSA Yatra,Binary Search,binarysearch basic,Implement a production-ready solution for Binarysearch Basic.,10
+QB_2404,Interview Prep,React Q&A,react-redux_mid,Debug the memory leak / bottleneck in this React Redux snippet.,20
+QB_2405,DSA Yatra,Two Pointers,twopointers_palindrome_Junior,Debug the memory leak / bottleneck in this Twopointers Palindrome snippet.,10
+QB_2406,Shiksha,React Interview,react state,Debug the memory leak / bottleneck in this React State snippet.,15
+QB_2407,Interview Prep,React Q&A,REACT_LIFECYCLE,Predict the console/runtime output for this React Lifecycle problem.,15
+QB_2408,Interview Prep,React Q&A,react-lifecycle Mid,  Optimize the query/algorithm performance for React Lifecycle.  ,15
+QB_2409,DSA Yatra,Binary Search,binarysearch basic,Compare two architectural approaches for Binarysearch Basic.,15
+QB_2410,OnCampus,Quantitative Aptitude,  aptitude probability jr  ,Explain the time complexity and edge cases of Aptitude Probability.,10
+QB_2411,Shiksha,Backend Dev,  node-express entry  ,Optimize the query/algorithm performance for Node Express.,10
+QB_2412,OnCampus,DBMS & SQL,SQL_JOINS_JR,Optimize the query/algorithm performance for Sql Joins.,10
+QB_2413,OnCampus,DBMS & SQL,sql_indexing,Optimize the query/algorithm performance for Sql Indexing.,5
+QB_2414,DSA Yatra,Arrays & Hashing,  arrays topk JR  ,Explain the time complexity and edge cases of Arrays Topk.,10
+QB_2415,Interview Prep,JavaScript Q&A,js async Junior,Predict the console/runtime output for this Js Async problem.,10
+QB_2416,OnCampus,Operating Systems,os_scheduling_Junior,  Explain the time complexity and edge cases of Os Scheduling.  ,10
+QB_2417,OnCampus,DBMS & SQL,  SQL_INDEXING_JR  ,  Debug the memory leak / bottleneck in this Sql Indexing snippet.  ,15
+QB_2418,Shiksha,JS Basics,JS CLOSURE JR,Debug the memory leak / bottleneck in this Js Closure snippet.,15
+QB_2419,DSA Yatra,Sliding Window,slidingwindow_substr-medium,Implement a production-ready solution for Slidingwindow Substr.,5
+QB_2420,OnCampus,Operating Systems,os_deadlock_Junior,  Debug the memory leak / bottleneck in this Os Deadlock snippet.  ,10
+QB_2421,Interview Prep,JavaScript Q&A,  js async_medium  ,Predict the console/runtime output for this Js Async problem.,5
+QB_2422,Shiksha,React Interview,  react_vdom_medium  ,  Predict the console/runtime output for this React Vdom problem.  ,5
+QB_2423,Interview Prep,React Q&A,react lifecycle-MEDIUM,  Debug the memory leak / bottleneck in this React Lifecycle snippet.  ,15
+QB_2424,DSA Yatra,Binary Search,  binarysearch_rotated_JR  ,Implement a production-ready solution for Binarysearch Rotated.,5
+QB_2425,Shiksha,React Interview,  react-hooks mid  ,Implement a production-ready solution for React Hooks.,20
+QB_2426,OnCampus,Quantitative Aptitude,aptitude-permutation Junior,Optimize the query/algorithm performance for Aptitude Permutation.,5
+QB_2427,OnCampus,DBMS & SQL,sql_indexing-Junior,  Explain the time complexity and edge cases of Sql Indexing.  ,10
+QB_2428,OnCampus,Operating Systems,  os deadlock  ,Debug the memory leak / bottleneck in this Os Deadlock snippet.,20
+QB_2429,Interview Prep,JavaScript Q&A,  js hoisting_JR  ,  Predict the console/runtime output for this Js Hoisting problem.  ,5
+QB_2430,OnCampus,DBMS & SQL,  sql_joins  ,Debug the memory leak / bottleneck in this Sql Joins snippet.,5
+QB_2431,Shiksha,Backend Dev,  node_express medium  ,Compare two architectural approaches for Node Express.,5
+QB_2432,DSA Yatra,Sliding Window,  slidingwindow-substr  ,Predict the console/runtime output for this Slidingwindow Substr problem.,10
+QB_2433,DSA Yatra,Arrays & Hashing,arrays_twosum-entry,  Explain the time complexity and edge cases of Arrays Twosum.  ,20
+QB_2434,DSA Yatra,Binary Search,  binarysearch_basic_mid  ,Optimize the query/algorithm performance for Binarysearch Basic.,20
+QB_2435,Interview Prep,JavaScript Q&A,  js_hoisting-Mid  ,  Debug the memory leak / bottleneck in this Js Hoisting snippet.  ,10
+QB_2436,Interview Prep,JavaScript Q&A,js_async mid,Debug the memory leak / bottleneck in this Js Async snippet.,15
+QB_2437,Shiksha,React Interview,react-hooks_MEDIUM,  Implement a production-ready solution for React Hooks.  ,5
+QB_2438,Shiksha,Logic Building,  logic arrays_MEDIUM  ,Optimize the query/algorithm performance for Logic Arrays.,15
+QB_2439,OnCampus,Computer Networks,  CN TCPIP-JR  ,Implement a production-ready solution for Cn Tcpip.,20
+QB_2440,Shiksha,Backend Dev,node express Junior,Compare two architectural approaches for Node Express.,15
+QB_2441,DSA Yatra,Sliding Window,SLIDINGWINDOW_SUBSTR-MID,Debug the memory leak / bottleneck in this Slidingwindow Substr snippet.,10
+QB_2442,DSA Yatra,Binary Search,BINARYSEARCH-BASIC MEDIUM,Explain the time complexity and edge cases of Binarysearch Basic.,5
+QB_2443,OnCampus,Computer Networks,cn_http,Explain the time complexity and edge cases of Cn Http.,20
+QB_2444,Interview Prep,JavaScript Q&A,  js-hoisting_medium  ,Optimize the query/algorithm performance for Js Hoisting.,10
+QB_2445,DSA Yatra,Sliding Window,  slidingwindow_max  ,Explain the time complexity and edge cases of Slidingwindow Max.,10
+QB_2446,OnCampus,DBMS & SQL,  sql_joins_Junior  ,Predict the console/runtime output for this Sql Joins problem.,10
+QB_2447,OnCampus,DBMS & SQL,  sql_indexing_JR  ,  Implement a production-ready solution for Sql Indexing.  ,15
+QB_2448,Shiksha,Logic Building,logic-arrays Junior,Compare two architectural approaches for Logic Arrays.,5
+QB_2449,Shiksha,JS Basics,js_closure-medium,Debug the memory leak / bottleneck in this Js Closure snippet.,15
+QB_2450,Interview Prep,System Design,sysdesign_urlshortener_Senior,Optimize the query/algorithm performance for Sysdesign Urlshortener.,5
+QB_2451,DSA Yatra,Binary Search,binarysearch rotated-MEDIUM,Debug the memory leak / bottleneck in this Binarysearch Rotated snippet.,20
+QB_2452,Interview Prep,System Design,  SYSDESIGN-CACHING_SENIOR  ,Optimize the query/algorithm performance for Sysdesign Caching.,10
+QB_2453,Shiksha,Logic Building,LOGIC-LOOPS MEDIUM,Implement a production-ready solution for Logic Loops.,15
+QB_2454,Interview Prep,React Q&A,REACT-REDUX MEDIUM,Implement a production-ready solution for React Redux.,20
+QB_2455,Shiksha,JS Basics,JS-PROMISES-JR,Optimize the query/algorithm performance for Js Promises.,10
+QB_2456,Shiksha,JS Basics,js-promises-medium,Predict the console/runtime output for this Js Promises problem.,15
+QB_2457,Shiksha,JS Basics,js-eventloop MEDIUM,  Implement a production-ready solution for Js Eventloop.  ,20
+QB_2458,Interview Prep,System Design,SYSDESIGN-CACHING SENIOR,Optimize the query/algorithm performance for Sysdesign Caching.,20
+QB_2459,Interview Prep,System Design,SYSDESIGN_CACHING-SR,  Explain the time complexity and edge cases of Sysdesign Caching.  ,20
+QB_2460,OnCampus,Computer Networks,  cn-http  ,Predict the console/runtime output for this Cn Http problem.,5
+QB_2461,Shiksha,JS Basics,JS EVENTLOOP MID,Optimize the query/algorithm performance for Js Eventloop.,20
+QB_2462,DSA Yatra,Arrays & Hashing,arrays-topk-MEDIUM,Compare two architectural approaches for Arrays Topk.,5
+QB_2463,DSA Yatra,Two Pointers,twopointers-water_medium,Explain the time complexity and edge cases of Twopointers Water.,20
+QB_2464,Shiksha,Backend Dev,NODE-REST JR,  Predict the console/runtime output for this Node Rest problem.  ,5
+QB_2465,DSA Yatra,Arrays & Hashing,arrays_topk Junior,  Explain the time complexity and edge cases of Arrays Topk.  ,15
+QB_2466,Shiksha,Backend Dev,NODE_REST JR,Optimize the query/algorithm performance for Node Rest.,10
+QB_2467,DSA Yatra,Two Pointers,twopointers_palindrome,Predict the console/runtime output for this Twopointers Palindrome problem.,15
+QB_2468,Interview Prep,System Design,  sysdesign ratelimiter senior  ,Explain the time complexity and edge cases of Sysdesign Ratelimiter.,20
+QB_2469,OnCampus,Operating Systems,  os_deadlock-Junior  ,Debug the memory leak / bottleneck in this Os Deadlock snippet.,5
+QB_2470,Shiksha,React Interview,react hooks-jr,Predict the console/runtime output for this React Hooks problem.,5
+QB_2471,Shiksha,Backend Dev,node-rest-entry,Compare two architectural approaches for Node Rest.,15
+QB_2472,Interview Prep,React Q&A,react_lifecycle-jr,Implement a production-ready solution for React Lifecycle.,15
+QB_2473,Shiksha,Logic Building,  LOGIC-ARRAYS MID  ,Implement a production-ready solution for Logic Arrays.,10
+QB_2474,Shiksha,JS Basics,js eventloop_MEDIUM,Implement a production-ready solution for Js Eventloop.,5
+QB_2475,Shiksha,JS Basics,js_eventloop medium,Debug the memory leak / bottleneck in this Js Eventloop snippet.,15
+QB_2476,Shiksha,Logic Building,logic_arrays_Junior,  Debug the memory leak / bottleneck in this Logic Arrays snippet.  ,5
+QB_2477,DSA Yatra,Binary Search,  binarysearch-basic  ,Predict the console/runtime output for this Binarysearch Basic problem.,15
+QB_2478,Interview Prep,React Q&A,REACT REDUX JR,Debug the memory leak / bottleneck in this React Redux snippet.,20
+QB_2479,Interview Prep,React Q&A,  REACT LIFECYCLE_MID  ,Optimize the query/algorithm performance for React Lifecycle.,10
+QB_2480,Interview Prep,React Q&A,react_lifecycle_Mid,  Predict the console/runtime output for this React Lifecycle problem.  ,15
+QB_2481,Shiksha,Backend Dev,node rest_mid,Explain the time complexity and edge cases of Node Rest.,10
+QB_2482,DSA Yatra,Sliding Window,SLIDINGWINDOW SUBSTR-ENTRY,Optimize the query/algorithm performance for Slidingwindow Substr.,10
+QB_2483,DSA Yatra,Sliding Window,slidingwindow_substr-Mid,  Implement a production-ready solution for Slidingwindow Substr.  ,10
+QB_2484,OnCampus,Quantitative Aptitude,APTITUDE_PERMUTATION-ENTRY,Explain the time complexity and edge cases of Aptitude Permutation.,20
+QB_2485,Interview Prep,JavaScript Q&A,js-async,Debug the memory leak / bottleneck in this Js Async snippet.,20
+QB_2486,Interview Prep,System Design,sysdesign ratelimiter-senior,Debug the memory leak / bottleneck in this Sysdesign Ratelimiter snippet.,10
+QB_2487,Shiksha,JS Basics,JS_PROMISES_MEDIUM,Debug the memory leak / bottleneck in this Js Promises snippet.,10
+QB_2488,DSA Yatra,Sliding Window,slidingwindow-max,Explain the time complexity and edge cases of Slidingwindow Max.,20
+QB_2489,Interview Prep,System Design,SYSDESIGN-URLSHORTENER_SR,Predict the console/runtime output for this Sysdesign Urlshortener problem.,15
+QB_2490,DSA Yatra,Sliding Window,  slidingwindow_substr_entry  ,Compare two architectural approaches for Slidingwindow Substr.,15
+QB_2491,DSA Yatra,Arrays & Hashing,  ARRAYS TOPK_MEDIUM  ,Predict the console/runtime output for this Arrays Topk problem.,5
+QB_2492,Interview Prep,React Q&A,react redux Mid,Implement a production-ready solution for React Redux.,10
+QB_2493,DSA Yatra,Sliding Window,slidingwindow-substr_Junior,Optimize the query/algorithm performance for Slidingwindow Substr.,15
+QB_2494,OnCampus,Operating Systems,os deadlock_entry,  Compare two architectural approaches for Os Deadlock.  ,10
+QB_2495,Shiksha,JS Basics,JS-PROMISES_MEDIUM,Optimize the query/algorithm performance for Js Promises.,15
+QB_2496,DSA Yatra,Arrays & Hashing,  ARRAYS_TOPK_MEDIUM  ,Optimize the query/algorithm performance for Arrays Topk.,10
+QB_2497,Interview Prep,System Design,sysdesign_ratelimiter_Senior,Compare two architectural approaches for Sysdesign Ratelimiter.,20
+QB_2498,Shiksha,JS Basics,JS EVENTLOOP_MEDIUM,Implement a production-ready solution for Js Eventloop.,15
+QB_2499,DSA Yatra,Two Pointers,twopointers_palindrome,  Explain the time complexity and edge cases of Twopointers Palindrome.  ,15
+QB_2500,Shiksha,Logic Building,  LOGIC ARRAYS ENTRY  ,Optimize the query/algorithm performance for Logic Arrays.,20
+QB_2501,OnCampus,Operating Systems,os scheduling,  Implement a production-ready solution for Os Scheduling.  ,5
+QB_2502,Shiksha,React Interview,  react_state Junior  ,  Optimize the query/algorithm performance for React State.  ,10
+QB_2503,DSA Yatra,Two Pointers,twopointers-water-jr,  Explain the time complexity and edge cases of Twopointers Water.  ,20
+QB_2504,DSA Yatra,Binary Search,BINARYSEARCH-ROTATED_MID,Compare two architectural approaches for Binarysearch Rotated.,10
+QB_2505,OnCampus,DBMS & SQL,  sql indexing JR  ,  Implement a production-ready solution for Sql Indexing.  ,15
+QB_2506,DSA Yatra,Arrays & Hashing,arrays anagram MEDIUM,Implement a production-ready solution for Arrays Anagram.,10
+QB_2507,Interview Prep,System Design,sysdesign_urlshortener senior,Compare two architectural approaches for Sysdesign Urlshortener.,15
+QB_2508,DSA Yatra,Arrays & Hashing,  ARRAYS ANAGRAM  ,Debug the memory leak / bottleneck in this Arrays Anagram snippet.,15
+QB_2509,Shiksha,React Interview,react vdom-jr,Implement a production-ready solution for React Vdom.,20
+QB_2510,DSA Yatra,Binary Search,  binarysearch-basic_MEDIUM  ,Debug the memory leak / bottleneck in this Binarysearch Basic snippet.,5
+QB_2511,DSA Yatra,Binary Search,binarysearch basic_Junior,  Implement a production-ready solution for Binarysearch Basic.  ,20
+QB_2512,OnCampus,Quantitative Aptitude,  aptitude permutation_Junior  ,Predict the console/runtime output for this Aptitude Permutation problem.,15
+QB_2513,Shiksha,Backend Dev,  NODE_EXPRESS_MEDIUM  ,Implement a production-ready solution for Node Express.,20
+QB_2514,Interview Prep,JavaScript Q&A,JS ASYNC ENTRY,  Explain the time complexity and edge cases of Js Async.  ,5
+QB_2515,Shiksha,Logic Building,  logic-loops_medium  ,  Explain the time complexity and edge cases of Logic Loops.  ,10
+QB_2516,Shiksha,JS Basics,js closure_Junior,Compare two architectural approaches for Js Closure.,20
+QB_2517,Interview Prep,React Q&A,react-redux-entry,Explain the time complexity and edge cases of React Redux.,20
+QB_2518,Shiksha,JS Basics,  js_eventloop-JR  ,Compare two architectural approaches for Js Eventloop.,5
+QB_2519,OnCampus,Operating Systems,os_scheduling_Junior,Optimize the query/algorithm performance for Os Scheduling.,10
+QB_2520,DSA Yatra,Sliding Window,SLIDINGWINDOW_MAX JR,Compare two architectural approaches for Slidingwindow Max.,15
